@@ -16,3 +16,4 @@ defaults:
 exclude:
   - ROADMAP.md
   - scripts
+  - captures
