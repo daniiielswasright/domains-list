@@ -463,3 +463,16 @@ details .domain-list {
   font-size: 13px;
   color: var(--text-secondary);
 }
+
+/* Shown inside <noscript> when JavaScript is off */
+.notice {
+  margin: 0 0 20px;
+  padding: 12px 16px;
+  border: 1px solid var(--heading-sub);
+  border-radius: 6px;
+  background: var(--bg-elevated);
+}
+
+.notice p:last-child {
+  margin-bottom: 0;
+}
