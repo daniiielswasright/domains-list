@@ -7,8 +7,8 @@ sdk.51.la,51.la,analytics,,root
 prod.cm.publishers.advertising.a2z.com,a2z.com,ads,,same as existing a2z.com
 redirect.prod.experiment.routing.cloudfront.aws.a2z.com,a2z.com,ads,,same as existing a2z.com
 www.abafreelegalanswers.org,abafreelegalanswers.org,websites-reference,,root
-about.google,about.google,websites-reference,,root
-cdn.accessibly.app,accessibly.app,websites-reference,,root
+about.google,about.google,help-support,,checked by hand
+cdn.accessibly.app,accessibly.app,app-web-services,,checked by hand
 action.aclu.org,aclu.org,websites-reference,,root
 static.aclu.org,aclu.org,websites-reference,,root
 ad-delivery.net,ad-delivery.net,ads,,root
@@ -1251,7 +1251,7 @@ hunt.io,hunt.io,security-privacy,,root
 hunter.io,hunter.io,analytics,,root
 api.i-meto.com,i-meto.com,app-web-services,,root
 data.iana.org,iana.org,dns-network,,root
-busuanzi.ibruce.info,ibruce.info,websites-reference,,root
+busuanzi.ibruce.info,ibruce.info,analytics,,checked by hand
 lookup.icann.org,icann.org,dns-network,,root
 id5-sync.com,id5-sync.com,ads,,root
 standards.ieee.org,ieee.org,websites-reference,,root
@@ -1674,7 +1674,7 @@ rayconglobal.com,rayconglobal.com,payments-commerce,,root
 www.recaptcha.net,recaptcha.net,security-privacy,,root
 embed.reddit.com,reddit.com,social,,most common for reddit.com
 www.reddit.com,reddit.com,social,,most common for reddit.com
-analytics.regex101.com,regex101.com,websites-reference,,root
+analytics.regex101.com,regex101.com,analytics,,checked by hand
 regex101.com,regex101.com,websites-reference,,root
 data.replo.app,replo.app,app-web-services,,root
 repology.org,repology.org,websites-reference,,root

@@ -1,0 +1,32 @@
+# Adult domains found in Remaining_Domains.txt, to merge into the adult content blocklist (ROADMAP item 4).
+# Root domains block every subdomain in NextDNS, Blokada and AdBlock-style lists.
+# 93 hostnames from the file, reduced to 29 entries.
+ahcdn.com
+amp-xvideos-com.cdn.ampproject.org
+darkfans.com
+doppiocdn.com
+exoclick.com
+growcdnssedge.com
+lpsg.com
+magsrv.com
+mmcdn.com
+nastykinkpigs.com
+orbsrv.com
+pemsrv.com
+porn.biz
+saawsedge.com
+sacdnssedge.com
+str8ongay.com
+strpst.com
+thisvid.com
+tsyndicate.com
+videoxx.com
+xhamster.com
+xhamsterlive.com
+xhcdn.com
+xnxx-cdn.com
+xnxx.com
+xvideos-cdn.com
+xvideos.com
+xvideos.net
+xxxviijmp.com
