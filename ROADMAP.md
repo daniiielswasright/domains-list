@@ -55,6 +55,13 @@ Threads, WhatsApp), Microsoft, Reddit, Snap, X Corp.
 ## 7. Uncategorized hostnames
 
 - [ ] Work through the ~530 left over from the working list and give each a category
+- [x] Check `Remaining_Domains.txt` (2,788 domains) against the site: 767 were already listed, 2,021 are new
+- [x] Put the 2,021 new ones in `_data/uncategorized.csv` with a proposed category, a flag and the reason for the category
+- [ ] Review the proposed categories, then move the domains onto the A–Z and category pages (and into `_data/domains.csv` with an owner)
+- [ ] Decide whether to add a "Websites, News & Reference" category (102 domains proposed for it)
+- [ ] Decide how to list the 850 randomly generated hostnames (`random` flag: DNS-leak test probes, cache nodes), for example as one pattern each instead of every host
+- [ ] Check the 24 `unverified` domains and drop the 16 `invalid` ones (typos, not real hostnames)
+- [ ] Send the 93 `adult` domains to the adult content blocklist (item 4)
 
 ## 8. "What it does" notes and owner
 
