@@ -42,6 +42,7 @@ domains-list/
     ├── analytics/
     ├── app-web-services/
     ├── cloud-hosting/
+    ├── developer/
     ├── device-browser-app-store/
     ├── dns-network/
     ├── help-support/

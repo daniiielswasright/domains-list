@@ -76,23 +76,23 @@ ip396432223.ahcdn.com,ahcdn.com,streaming,random;adult,same as existing ahcdn.co
 ip407877969.ahcdn.com,ahcdn.com,streaming,random;adult,same as existing ahcdn.com
 ip437127901.ahcdn.com,ahcdn.com,streaming,random;adult,same as existing ahcdn.com
 ip59439325.ahcdn.com,ahcdn.com,streaming,random;adult,same as existing ahcdn.com
-cedexis-test.akamaized.net,akamaized.net,cloud-hosting,,root
+cedexis-test.akamaized.net,akamaized.net,analytics,,checked by hand
 c.albss.com,albss.com,analytics,,seen on Shopify stores such as fashionnova.com (urlscan)
 2bdid0vsm6-dsn.algolia.net,algolia.net,app-web-services,,root
 firefox-settings-attachments.cdn.allizom.org,allizom.org,device-browser-app-store,,root
 firefox.settings.services.allizom.org,allizom.org,device-browser-app-store,,root
 aax-events-cell01-cf.us-east.ono.axp.amazon-adsystem.com,amazon-adsystem.com,ads,,same as existing amazon-adsystem.com
 aax-events-cell02-cf.us-east.3px.axp.amazon-adsystem.com,amazon-adsystem.com,ads,,same as existing amazon-adsystem.com
-aax-us-east-retail-direct.amazon.com,amazon.com,identity-authentication,,same as existing amazon.com
+aax-us-east-retail-direct.amazon.com,amazon.com,ads,,checked by hand
 api.amazon.com,amazon.com,identity-authentication,,same as existing amazon.com
-appx.transient.amazon.com,amazon.com,identity-authentication,,same as existing amazon.com
-arcus-uswest.amazon.com,amazon.com,identity-authentication,,same as existing amazon.com
-data.amazon.com,amazon.com,identity-authentication,,same as existing amazon.com
-fls-na.amazon.com,amazon.com,identity-authentication,,same as existing amazon.com
-msh.amazon.com,amazon.com,identity-authentication,,same as existing amazon.com
-unagi-na.amazon.com,amazon.com,identity-authentication,,same as existing amazon.com
-unagi.amazon.com,amazon.com,identity-authentication,,same as existing amazon.com
-www.amazon.com,amazon.com,identity-authentication,,same as existing amazon.com
+appx.transient.amazon.com,amazon.com,app-web-services,,checked by hand
+arcus-uswest.amazon.com,amazon.com,app-web-services,,checked by hand
+data.amazon.com,amazon.com,analytics,,checked by hand
+fls-na.amazon.com,amazon.com,analytics,,checked by hand
+msh.amazon.com,amazon.com,app-web-services,,checked by hand
+unagi-na.amazon.com,amazon.com,analytics,,checked by hand
+unagi.amazon.com,amazon.com,analytics,,checked by hand
+www.amazon.com,amazon.com,payments-commerce,,checked by hand
 actioncenter.s3.us-west-1.amazonaws.com,amazonaws.com,cloud-hosting,,most common for amazonaws.com
 comet-test-fr.s3.eu-central-1.amazonaws.com,amazonaws.com,cloud-hosting,,most common for amazonaws.com
 ppl-ai-code-interpreter-files.s3.amazonaws.com,amazonaws.com,cloud-hosting,,most common for amazonaws.com
@@ -107,16 +107,16 @@ emteria-com.cdn.ampproject.org,ampproject.org,cloud-hosting,,most common for amp
 www-cbsnews-com.cdn.ampproject.org,ampproject.org,cloud-hosting,,most common for ampproject.org
 www-psychologytoday-com.cdn.ampproject.org,ampproject.org,cloud-hosting,,most common for ampproject.org
 www-take--a--screenshot-org.cdn.ampproject.org,ampproject.org,cloud-hosting,,most common for ampproject.org
-developer.android.com,android.com,dns-network,,same as existing android.com
-source.android.com,android.com,dns-network,,same as existing android.com
+developer.android.com,android.com,developer,,checked by hand
+source.android.com,android.com,developer,,checked by hand
 anonyome.com,anonyome.com,messaging,,same as existing anonyome.com
 api.service.anonyome.com,anonyome.com,messaging,,same as existing anonyome.com
 engine.apikik.com,apikik.com,messaging,,root
 prlds.appia.com,appia.com,ads,,root
 auth.itunes.apple.com,apple.com,identity-authentication,,keyword
-play-edge.itunes.apple.com,apple.com,device-browser-app-store,,keyword
-play.itunes.apple.com,apple.com,device-browser-app-store,,keyword
-uts-api.itunes.apple.com,apple.com,device-browser-app-store,,most common for apple.com
+play-edge.itunes.apple.com,apple.com,streaming,,checked by hand
+play.itunes.apple.com,apple.com,streaming,,checked by hand
+uts-api.itunes.apple.com,apple.com,streaming,,checked by hand
 vod-ap-aoc.tv.apple.com,apple.com,streaming,,checked by hand
 xp.apple.com,apple.com,analytics,,checked by hand
 b.applovin.com,applovin.com,ads,,same as existing applovin.com
@@ -138,9 +138,9 @@ muzwxn-inapps.appsflyersdk.com,appsflyersdk.com,analytics,,same as existing apps
 privacy-sandbox.appsflyersdk.com,appsflyersdk.com,analytics,,same as existing appsflyersdk.com
 sxvbqd.cdn-settings.appsflyersdk.com,appsflyersdk.com,analytics,,same as existing appsflyersdk.com
 authservice-dot-moto-engage.appspot.com,appspot.com,app-web-services,,most common for appspot.com
-netlog-viewer.appspot.com,appspot.com,app-web-services,,most common for appspot.com
+netlog-viewer.appspot.com,appspot.com,developer,,checked by hand
 smartstream-bg-dot-moto-engage.appspot.com,appspot.com,app-web-services,,most common for appspot.com
-web-dot-devsite-v2-prod-3p.appspot.com,appspot.com,app-web-services,,most common for appspot.com
+web-dot-devsite-v2-prod-3p.appspot.com,appspot.com,developer,,checked by hand
 api.apptentive.com,apptentive.com,help-support,,root
 cdn.arcade.software,arcade.software,app-web-services,,root
 demo.arcade.software,arcade.software,app-web-services,,root
@@ -150,11 +150,11 @@ athena.archive.org,archive.org,websites-reference,,root
 wayback-api.archive.org,archive.org,websites-reference,,root
 web-static.archive.org,archive.org,websites-reference,,root
 web.archive.org,archive.org,websites-reference,,root
-rdap-bootstrap.arin.net,arin.net,identity-authentication,,same as existing arin.net
-rdap.arin.net,arin.net,identity-authentication,,same as existing arin.net
-search.arin.net,arin.net,identity-authentication,,same as existing arin.net
-whois.arin.net,arin.net,identity-authentication,,same as existing arin.net
-www.arin.net,arin.net,identity-authentication,,same as existing arin.net
+rdap-bootstrap.arin.net,arin.net,dns-network,,checked by hand
+rdap.arin.net,arin.net,dns-network,,checked by hand
+search.arin.net,arin.net,dns-network,,checked by hand
+whois.arin.net,arin.net,dns-network,,checked by hand
+www.arin.net,arin.net,dns-network,,checked by hand
 github-api.arkoselabs.com,arkoselabs.com,security-privacy,,root
 arxiv.org,arxiv.org,websites-reference,,root
 static.arxiv.org,arxiv.org,websites-reference,,root
@@ -182,7 +182,7 @@ sstats.bitdefender.com,bitdefender.com,security-privacy,,root
 www.bitdefender.com,bitdefender.com,security-privacy,,root
 eu.nimbus.bitdefender.net,bitdefender.net,security-privacy,,root
 popups.bitespeed.co,bitespeed.co,ads,,root
-images.bitmoji.com,bitmoji.com,device-browser-app-store,,root
+images.bitmoji.com,bitmoji.com,social,,checked by hand
 cdn.bizible.com,bizible.com,analytics,,root
 resources.blogblog.com,blogblog.com,cloud-hosting,,root
 www.blogger.com,blogger.com,cloud-hosting,,root
@@ -198,14 +198,14 @@ bqdqbfiyccvt.com,bqdqbfiyccvt.com,ads,dead,no longer resolves; random name regis
 www.bramptonlibrary.ca,bramptonlibrary.ca,websites-reference,,root
 www.branah.com,branah.com,websites-reference,,root
 obs.sd559908.js.brandsmat.com,brandsmat.com,ads,,"ads on parked domains (urlscan, Above.com)"
-analytics.brave.com,brave.com,device-browser-app-store,,root
+analytics.brave.com,brave.com,analytics,,checked by hand
 brave.com,brave.com,device-browser-app-store,,root
-cdn.search.brave.com,brave.com,device-browser-app-store,,root
-imgs.search.brave.com,brave.com,device-browser-app-store,,root
+cdn.search.brave.com,brave.com,app-web-services,,checked by hand
+imgs.search.brave.com,brave.com,app-web-services,,checked by hand
 laptop-updates.brave.com,brave.com,device-browser-app-store,,root
 referrals.brave.com,brave.com,device-browser-app-store,,root
-search.brave.com,brave.com,device-browser-app-store,,root
-tiles.search.brave.com,brave.com,device-browser-app-store,,root
+search.brave.com,brave.com,app-web-services,,checked by hand
+tiles.search.brave.com,brave.com,app-web-services,,checked by hand
 edge.api.brightcove.com,brightcove.com,streaming,,same as existing brightcove.com
 metrics.brightcove.com,brightcove.com,streaming,,same as existing brightcove.com
 players.brightcove.net,brightcove.net,streaming,,root
@@ -346,7 +346,7 @@ bsky.app,bsky.app,social,,same as existing bsky.app
 api.btloader.com,btloader.com,ads,,root
 btloader.com,btloader.com,ads,,root
 srv.buysellads.com,buysellads.com,ads,,root
-lf3-cdn-tos.bytecdntp.com,bytecdntp.com,device-browser-app-store,,root
+lf3-cdn-tos.bytecdntp.com,bytecdntp.com,cloud-hosting,,checked by hand
 c.gle,c.gle,app-web-services,,root
 subdomainfinder.c99.nl,c99.nl,security-privacy,,root
 assets.calendly.com,calendly.com,productivity,,root
@@ -357,9 +357,9 @@ internal.cashappapi.com,cashappapi.com,payments-commerce,,root
 cdn.cbd.int,cbd.int,websites-reference,,root
 media.ccc.de,ccc.de,websites-reference,,root
 static.media.ccc.de,ccc.de,websites-reference,,root
-appleid.cdn-apple.com,cdn-apple.com,device-browser-app-store,,root
-applepay.cdn-apple.com,cdn-apple.com,device-browser-app-store,,root
-mediaservices.cdn-apple.com,cdn-apple.com,device-browser-app-store,,root
+appleid.cdn-apple.com,cdn-apple.com,identity-authentication,,checked by hand
+applepay.cdn-apple.com,cdn-apple.com,payments-commerce,,checked by hand
+mediaservices.cdn-apple.com,cdn-apple.com,streaming,,checked by hand
 cdn-cookieyes.com,cdn-cookieyes.com,security-privacy,,root
 www.cdn-net.com,cdn-net.com,cloud-hosting,,root
 cdn.wtf,cdn.wtf,app-web-services,unverified,root
@@ -379,11 +379,11 @@ realtime.chatgpt.com,chatgpt.com,ai,,same as existing chatgpt.com
 chicagoreader.com,chicagoreader.com,websites-reference,,root
 chimpstatic.com,chimpstatic.com,ads,,root
 www.chinageo.com.cn,chinageo.com.cn,location,,root
-developer.chrome.com,chrome.com,device-browser-app-store,,root
+developer.chrome.com,chrome.com,developer,,checked by hand
 chromecast.com,chromecast.com,device-browser-app-store,,root
-chromestatus.com,chromestatus.com,device-browser-app-store,,root
-dev.chromium.org,chromium.org,device-browser-app-store,,root
-www.chromium.org,chromium.org,device-browser-app-store,,root
+chromestatus.com,chromestatus.com,developer,,checked by hand
+dev.chromium.org,chromium.org,developer,,checked by hand
+www.chromium.org,chromium.org,developer,,checked by hand
 static.cimcontent.net,cimcontent.net,cloud-hosting,,root
 apix.cisco.com,cisco.com,dns-network,,root
 crs.cloudapps.cisco.com,cisco.com,dns-network,,root
@@ -395,7 +395,7 @@ search-new.civitai.com,civitai.com,ai,,root
 cjvplwnfacl.com,cjvplwnfacl.com,ads,dead,no longer resolves; random name registered Feb 2026
 www.clarity.ms,clarity.ms,analytics,,root
 outlook.cloud.microsoft,cloud.microsoft,productivity,,root
-cf-assets.www.cloudflare.com,cloudflare.com,dns-network,,most common for cloudflare.com
+cf-assets.www.cloudflare.com,cloudflare.com,cloud-hosting,,checked by hand
 ip-check-perf.radar.cloudflare.com,cloudflare.com,dns-network,,most common for cloudflare.com
 perplexity-ai.cloudflareaccess.com,cloudflareaccess.com,security-privacy,,root
 d1b3llzbo1rqxo.cloudfront.net,cloudfront.net,cloud-hosting,,same as existing cloudfront.net
@@ -420,8 +420,8 @@ dnn506yrbagrg.cloudfront.net,cloudfront.net,cloud-hosting,,same as existing clou
 dob8mz9t40csq.cloudfront.net,cloudfront.net,cloud-hosting,,same as existing cloudfront.net
 dowpznhhyvkm4.cloudfront.net,cloudfront.net,cloud-hosting,,same as existing cloudfront.net
 cdn.codeblackbelt.com,codeblackbelt.com,app-web-services,,root
-codepoints.net,codepoints.net,websites-reference,,root
-coloroptimizer.com,coloroptimizer.com,websites-reference,,root
+codepoints.net,codepoints.net,developer,,checked by hand
+coloroptimizer.com,coloroptimizer.com,developer,,checked by hand
 api.company-target.com,company-target.com,ads,,root
 benchmarks.cdn-b.compute-pipe.com,compute-pipe.com,analytics,,root
 benchmarks.cdn-c.compute-pipe.com,compute-pipe.com,analytics,,root
@@ -449,7 +449,7 @@ dd133.com,dd133.com,ads,,ad script on file-hosting and piracy sites (urlscan)
 tag.demandbase.com,demandbase.com,ads,,root
 block-test.developerdan.com,developerdan.com,security-privacy,,root
 www.github.developerdan.com,developerdan.com,security-privacy,,root
-devmodules.com,devmodules.com,websites-reference,,software studio website (urlscan)
+devmodules.com,devmodules.com,developer,,checked by hand
 dap.digitalgov.gov,digitalgov.gov,websites-reference,,root
 cdn-amer-prod.digitalturbine.com,digitalturbine.com,ads,,same as existing digitalturbine.com
 ignite-ui-webview.digitalturbine.com,digitalturbine.com,ads,,same as existing digitalturbine.com
@@ -460,15 +460,15 @@ mrcoles.disqus.com,disqus.com,social,,root
 realtime.services.disqus.com,disqus.com,social,,root
 a.disquscdn.com,disquscdn.com,social,,root
 c.disquscdn.com,disquscdn.com,social,,root
-docs.djangoproject.com,djangoproject.com,websites-reference,,root
-media.djangoproject.com,djangoproject.com,websites-reference,,root
-static.djangoproject.com,djangoproject.com,websites-reference,,root
-www.djangoproject.com,djangoproject.com,websites-reference,,root
+docs.djangoproject.com,djangoproject.com,developer,,checked by hand
+media.djangoproject.com,djangoproject.com,developer,,checked by hand
+static.djangoproject.com,djangoproject.com,developer,,checked by hand
+www.djangoproject.com,djangoproject.com,developer,,checked by hand
 ab.dns-finder.com,dns-finder.com,dns-network,,root
 dns.google,dns.google,dns-network,,root
 dns.neztrnw,dns.neztrnw,,invalid,typo of a NextDNS test host
 dnschecker.org,dnschecker.org,dns-network,,root
-support.dnsimple.com,dnsimple.com,dns-network,,root
+support.dnsimple.com,dnsimple.com,help-support,,checked by hand
 06ff6ec4-28a5-47ea-b58f-aa6eb076d843.test.dnsleaktest.com,dnsleaktest.com,security-privacy,random,root
 087562c9-348f-4a80-a809-06d9cbc5d861.test.dnsleaktest.com,dnsleaktest.com,security-privacy,random,root
 093b8a6f-45ab-4652-8adb-74df64528e18.test.dnsleaktest.com,dnsleaktest.com,security-privacy,random,root
@@ -549,10 +549,10 @@ esm.sh,esm.sh,cloud-hosting,,root
 cdn-api.ethyca.com,ethyca.com,security-privacy,,root
 lb.eu-1-id5-sync.com,eu-1-id5-sync.com,ads,,root
 lbs.eu-1-id5-sync.com,eu-1-id5-sync.com,ads,,root
-reports.exodus-privacy.eu.org,eu.org,dns-network,,root
+reports.exodus-privacy.eu.org,eu.org,security-privacy,,checked by hand
 pixel.everesttech.net,everesttech.net,ads,,root
 static.everyaction.com,everyaction.com,messaging,,root
-example.org,example.org,websites-reference,,root
+example.org,example.org,developer,,checked by hand
 ads.exoclick.com,exoclick.com,ads,adult,root
 www.expandurl.net,expandurl.net,security-privacy,,root
 f-droid.org,f-droid.org,device-browser-app-store,,root
@@ -569,7 +569,7 @@ www.fing.com,fing.com,dns-network,,root
 api.fing.io,fing.io,dns-network,,root
 cdn.fing.io,fing.io,dns-network,,root
 cdn.finsweet.com,finsweet.com,app-web-services,,root
-flagsapi.com,flagsapi.com,app-web-services,,root
+flagsapi.com,flagsapi.com,developer,,checked by hand
 servedby.flashtalking.com,flashtalking.com,ads,,root
 ic-nss.flixcdn.com,flixcdn.com,cloud-hosting,,root
 thumb-ah.flixcdn.com,flixcdn.com,cloud-hosting,,root
@@ -578,11 +578,11 @@ ka-p.fontawesome.com,fontawesome.com,cloud-hosting,,same as existing fontawesome
 kit.fontawesome.com,fontawesome.com,cloud-hosting,,same as existing fontawesome.com
 pro.fontawesome.com,fontawesome.com,cloud-hosting,,same as existing fontawesome.com
 api.fouanalytics.com,fouanalytics.com,analytics,,root
-framer.com,framer.com,analytics,,same as existing framer.com
+framer.com,framer.com,cloud-hosting,,checked by hand
 app.framerstatic.com,framerstatic.com,cloud-hosting,,root
 framerusercontent.com,framerusercontent.com,cloud-hosting,,root
 global.frcapi.com,frcapi.com,security-privacy,,root
-www.freeformatter.com,freeformatter.com,websites-reference,,root
+www.freeformatter.com,freeformatter.com,developer,,checked by hand
 www.freeguides.com,freeguides.com,websites-reference,,root
 freehuides.cc,freehuides.cc,,invalid,likely typo of freeguides
 georgia.freelegalanswers.org,freelegalanswers.org,websites-reference,,root
@@ -607,11 +607,11 @@ media1.giphy.com,giphy.com,streaming,,root
 media2.giphy.com,giphy.com,streaming,,root
 media3.giphy.com,giphy.com,streaming,,root
 media4.giphy.com,giphy.com,streaming,,root
-github.blog,github.blog,websites-reference,,root
+github.blog,github.blog,developer,,checked by hand
 epstein-docs.github.io,github.io,cloud-hosting,,root
 owasp-amass.github.io,github.io,cloud-hosting,,root
 teamnewpipe.github.io,github.io,cloud-hosting,,root
-twitterdev.github.io,github.io,cloud-hosting,,root
+twitterdev.github.io,github.io,developer,,checked by hand
 support-assets.githubassets.com,githubassets.com,cloud-hosting,,same as existing githubassets.com
 avatars0.githubusercontent.com,githubusercontent.com,cloud-hosting,,most common for githubusercontent.com
 avatars1.githubusercontent.com,githubusercontent.com,cloud-hosting,,most common for githubusercontent.com
@@ -636,8 +636,8 @@ appsgrowthpromo-pa.clients6.google.com,google.com,ads,,keyword
 blobcomments-pa.clients6.google.com,google.com,productivity,,keyword
 cloud.google.com,google.com,cloud-hosting,,checked by hand
 colab.research.google.com,google.com,ai,,keyword
-developers.google.com,google.com,help-support,,keyword
-docs.cloud.google.com,google.com,cloud-hosting,,checked by hand
+developers.google.com,google.com,developer,,checked by hand
+docs.cloud.google.com,google.com,help-support,,checked by hand
 docs.google.com,google.com,productivity,,keyword
 drivefrontend-pa.clients6.google.com,google.com,productivity,,keyword
 espresso-pa.clients6.google.com,google.com,app-web-services,,checked by hand
@@ -670,7 +670,7 @@ www.googleapis.com,googleapis.com,app-web-services,,most common for googleapis.c
 youtube.googleapis.com,googleapis.com,streaming,,checked by hand
 toolbox.googleapps.com,googleapps.com,productivity,,root
 www.googlenestcommunity.com,googlenestcommunity.com,help-support,,root
-chromium.googlesource.com,googlesource.com,device-browser-app-store,,root
+chromium.googlesource.com,googlesource.com,developer,,checked by hand
 www.googletagservices.com,googletagservices.com,ads,,root
 ap2.googleusercontent.com,googleusercontent.com,cloud-hosting,,most common for googleusercontent.com
 lh7-rt.googleusercontent.com,googleusercontent.com,cloud-hosting,,most common for googleusercontent.com
@@ -1216,20 +1216,20 @@ hatching.io,hatching.io,security-privacy,,root
 vtm-cdn.hbwrapper.com,hbwrapper.com,ads,,root
 api.helpshift.com,helpshift.com,help-support,,root
 hero.page,hero.page,social,,root
-docs.hetzner.com,hetzner.com,cloud-hosting,,root
+docs.hetzner.com,hetzner.com,help-support,,checked by hand
 use.hetzner.com,hetzner.com,cloud-hosting,,root
 cas-bridge.xethub.hf.co,hf.co,ai,,root
-3ple-a-sitecraft-pro-build-websites-in-a-snap.static.hf.space,hf.space,cloud-hosting,,root
-api.hf.space,hf.space,cloud-hosting,,root
-fireredteam-firered-image-edit-1-0.hf.space,hf.space,cloud-hosting,,root
-jbilcke-hf-ai-app-factory.hf.space,hf.space,cloud-hosting,,root
-mrfakename-z-image-turbo.hf.space,hf.space,cloud-hosting,,root
-nomic-ai-bigcode-ta-prompt.static.hf.space,hf.space,cloud-hosting,,root
-otst-osw-studio.hf.space,hf.space,cloud-hosting,,root
-scfc-site.static.hf.space,hf.space,cloud-hosting,,root
-xenova-the-tokenizer-playground.static.hf.space,hf.space,cloud-hosting,,root
+3ple-a-sitecraft-pro-build-websites-in-a-snap.static.hf.space,hf.space,ai,,checked by hand
+api.hf.space,hf.space,ai,,checked by hand
+fireredteam-firered-image-edit-1-0.hf.space,hf.space,ai,,checked by hand
+jbilcke-hf-ai-app-factory.hf.space,hf.space,ai,,checked by hand
+mrfakename-z-image-turbo.hf.space,hf.space,ai,,checked by hand
+nomic-ai-bigcode-ta-prompt.static.hf.space,hf.space,ai,,checked by hand
+otst-osw-studio.hf.space,hf.space,ai,,checked by hand
+scfc-site.static.hf.space,hf.space,ai,,checked by hand
+xenova-the-tokenizer-playground.static.hf.space,hf.space,ai,,checked by hand
 v1.hitokoto.cn,hitokoto.cn,app-web-services,,root
-software.hixie.ch,hixie.ch,websites-reference,,root
+software.hixie.ch,hixie.ch,developer,,checked by hand
 rum.hlx.page,hlx.page,cloud-hosting,,root
 www.homedepot.com,homedepot.com,payments-commerce,,root
 hoo.be,hoo.be,social,,root
@@ -1308,7 +1308,7 @@ data.jsdelivr.com,jsdelivr.com,cloud-hosting,,root
 www.jsdelivr.com,jsdelivr.com,cloud-hosting,,root
 cdnwidget.judge.me,judge.me,payments-commerce,,root
 tracking.aws.judge.me,judge.me,payments-commerce,,root
-dns-lookup.jvns.ca,jvns.ca,websites-reference,,root
+dns-lookup.jvns.ca,jvns.ca,developer,,checked by hand
 clientmetrics-augmentum.kik.com,kik.com,analytics,,checked by hand
 platform.kik.com,kik.com,messaging,,most common for kik.com
 profilepics.cf.kik.com,kik.com,messaging,,most common for kik.com
@@ -1332,14 +1332,14 @@ email.librarycustomer.org,librarycustomer.org,websites-reference,,root
 librarycustomer.org,librarycustomer.org,websites-reference,,root
 subscriptions.librarycustomer.org,librarycustomer.org,websites-reference,,root
 static.libsyn.com,libsyn.com,streaming,,root
-snap.licdn.com,licdn.com,social,,most common for licdn.com
+snap.licdn.com,licdn.com,analytics,,checked by hand
 click.liftoff.io,liftoff.io,ads,,root
 lingojam.com,lingojam.com,websites-reference,,root
 link.me,link.me,social,,root
-px.ads.linkedin.com,linkedin.com,social,,same as existing linkedin.com
+px.ads.linkedin.com,linkedin.com,ads,,checked by hand
 fpt.live.com,live.com,identity-authentication,,same as existing live.com
-odc.officeapps.live.com,live.com,identity-authentication,,same as existing live.com
-outlook.live.com,live.com,identity-authentication,,same as existing live.com
+odc.officeapps.live.com,live.com,productivity,,checked by hand
+outlook.live.com,live.com,messaging,,checked by hand
 signup.live.com,live.com,identity-authentication,,same as existing live.com
 lptag.liveperson.net,liveperson.net,help-support,,root
 publisher.liveperson.net,liveperson.net,help-support,,root
@@ -1362,7 +1362,7 @@ form-assets.mailchimp.com,mailchimp.com,messaging,,root
 mailmeteor.com,mailmeteor.com,messaging,,root
 munchkin.marketo.net,marketo.net,ads,,root
 cdn.materialdesignicons.com,materialdesignicons.com,cloud-hosting,,root
-m.media-amazon.com,media-amazon.com,device-browser-app-store,,root
+m.media-amazon.com,media-amazon.com,cloud-hosting,,checked by hand
 mcd270n34363.karere.mega.nz,mega.nz,messaging,,most common for mega.nz
 server.megabrain.co,megabrain.co,ads,,"Kontext, an ad platform for AI apps (urlscan)"
 wc.meson.ai,meson.ai,ai,,root
@@ -1380,17 +1380,17 @@ d-ipv6.mmapiws.com,mmapiws.com,app-web-services,,root
 thumb.live.mmcdn.com,mmcdn.com,streaming,adult,root
 mocoshow.com,mocoshow.com,websites-reference,,root
 eventfnt-us.dsp-api.moloco.com,moloco.com,ads,,same as existing moloco.com
-momentjs.com,momentjs.com,websites-reference,,root
+momentjs.com,momentjs.com,developer,,checked by hand
 motpaks.com,motpaks.com,websites-reference,unverified,root
-treestatus.prod.lando.prod.cloudops.mozgcp.net,mozgcp.net,device-browser-app-store,,root
+treestatus.prod.lando.prod.cloudops.mozgcp.net,mozgcp.net,developer,,checked by hand
 merino.services.mozilla.com,mozilla.com,app-web-services,,checked by hand
 shavar.services.mozilla.com,mozilla.com,security-privacy,,checked by hand
 stun.services.mozilla.com,mozilla.com,dns-network,,checked by hand
 img-getpocket.cdn.mozilla.net,mozilla.net,device-browser-app-store,,same as existing mozilla.net
 ads.mozilla.org,mozilla.org,ads,,keyword
-hg-edge.mozilla.org,mozilla.org,device-browser-app-store,,most common for mozilla.org
-treeherder.mozilla.org,mozilla.org,device-browser-app-store,,most common for mozilla.org
-mrcoles.com,mrcoles.com,websites-reference,,root
+hg-edge.mozilla.org,mozilla.org,developer,,checked by hand
+treeherder.mozilla.org,mozilla.org,developer,,checked by hand
+mrcoles.com,mrcoles.com,developer,,checked by hand
 az416426.vo.msecnd.net,msecnd.net,cloud-hosting,,root
 www.msn.com,msn.com,websites-reference,,root
 api.mxtoolbox.com,mxtoolbox.com,dns-network,,root
@@ -1412,7 +1412,7 @@ nastykinkpigs.com,nastykinkpigs.com,streaming,adult,root
 www.secnav.navy.mil,navy.mil,websites-reference,,root
 nearby.pw,nearby.pw,dns-network,dead,no longer resolves
 aefd.nelreports.net,nelreports.net,analytics,,root
-searx.neocities.org,neocities.org,cloud-hosting,,root
+searx.neocities.org,neocities.org,app-web-services,,checked by hand
 3xv7fu3z8yim1bz9jt1v7ro7-wpengine.netdna-ssl.com,netdna-ssl.com,cloud-hosting,,root
 netdna-ssl.com,netdna-ssl.com,cloud-hosting,,root
 static.netify.ai,netify.ai,dns-network,,same as existing netify.ai
@@ -1582,7 +1582,7 @@ a.omappapi.com,omappapi.com,app-web-services,,root
 matcher.onecoolweb.com,onecoolweb.com,ads,dead,no longer resolves
 privacyportal-in-cdn.onetrust.com,onetrust.com,security-privacy,,same as existing onetrust.com
 privacyportal-in.onetrust.com,onetrust.com,security-privacy,,same as existing onetrust.com
-onlinetools.com,onlinetools.com,websites-reference,,root
+onlinetools.com,onlinetools.com,developer,,checked by hand
 support.onsip.com,onsip.com,messaging,,root
 cn-dc1.oojoovae.org,oojoovae.org,dns-network,unverified,root
 openai.com,openai.com,ai,,most common for openai.com
@@ -1590,7 +1590,7 @@ a.opoxv.com,opoxv.com,ads,,ad script on gambling sites (urlscan)
 s.opoxv.com,opoxv.com,ads,,ad script on gambling sites (urlscan)
 na.edge.optable.co,optable.co,ads,,root
 optimise.net,optimise.net,ads,,root
-docs.oracle.com,oracle.com,cloud-hosting,,root
+docs.oracle.com,oracle.com,help-support,,checked by hand
 a.orbsrv.com,orbsrv.com,ads,adult,root
 s.orbsrv.com,orbsrv.com,ads,adult,root
 cmp.osano.com,osano.com,security-privacy,,root
@@ -1598,12 +1598,12 @@ blog.ostorlab.co,ostorlab.co,security-privacy,,root
 live.outlook.com,outlook.com,messaging,,root
 assets.oyoroomscdn.com,oyoroomscdn.com,payments-commerce,,root
 oyoroomscdn.com,oyoroomscdn.com,payments-commerce,,root
-ara.paa-reporting-advertising.amazon,paa-reporting-advertising.amazon,device-browser-app-store,,root
+ara.paa-reporting-advertising.amazon,paa-reporting-advertising.amazon,ads,,checked by hand
 cdn.paddle.com,paddle.com,payments-commerce,,root
 api.pagepeeker.com,pagepeeker.com,security-privacy,,root
 nextdns.pages.dev,pages.dev,dns-network,,checked by hand
 api16-access-wf-sg.pangle.io,pangle.io,ads,,root
-parseurlonline.com,parseurlonline.com,websites-reference,,root
+parseurlonline.com,parseurlonline.com,developer,,checked by hand
 js.partnerstack.com,partnerstack.com,ads,,root
 c.paypal.com,paypal.com,payments-commerce,,root
 t.paypal.com,paypal.com,payments-commerce,,root
@@ -1666,7 +1666,7 @@ k.qwant.com,qwant.com,app-web-services,,root
 mn.qwant.com,qwant.com,app-web-services,,root
 www.qwant.com,qwant.com,app-web-services,,root
 widget.qweather.net,qweather.net,location,,root
-assets.docs.rackspace.com,rackspace.com,cloud-hosting,,root
+assets.docs.rackspace.com,rackspace.com,help-support,,checked by hand
 api.radar.io,radar.io,location,,root
 assets.rapidedge.io,rapidedge.io,analytics,,root
 metrics.rapidedge.io,rapidedge.io,analytics,,root
@@ -1675,9 +1675,9 @@ www.recaptcha.net,recaptcha.net,security-privacy,,root
 embed.reddit.com,reddit.com,social,,most common for reddit.com
 www.reddit.com,reddit.com,social,,most common for reddit.com
 analytics.regex101.com,regex101.com,analytics,,checked by hand
-regex101.com,regex101.com,websites-reference,,root
+regex101.com,regex101.com,developer,,checked by hand
 data.replo.app,replo.app,app-web-services,,root
-repology.org,repology.org,websites-reference,,root
+repology.org,repology.org,developer,,checked by hand
 www.researchgate.net,researchgate.net,websites-reference,,root
 www.reversely.ai,reversely.ai,security-privacy,,root
 cdn.richpanel.com,richpanel.com,help-support,,root
@@ -1700,12 +1700,12 @@ scm.sc-jpl.com,sc-jpl.com,websites-reference,unverified,root
 s7d1.scene7.com,scene7.com,cloud-hosting,,root
 cdn-api.scruffapp.com,scruffapp.com,social,,root
 cdn-profilemedia.scruffapp.com,scruffapp.com,social,,root
-sd-pronunciation-processed-videos.sdcdns.com,sdcdns.com,cloud-hosting,,root
+sd-pronunciation-processed-videos.sdcdns.com,sdcdns.com,streaming,,checked by hand
 searchandhelp.com,searchandhelp.com,app-web-services,,root
 searx.space,searx.space,app-web-services,,root
 seclists.org,seclists.org,security-privacy,,root
 seek.fyi,seek.fyi,app-web-services,,root
-blog.selvansoft.com,selvansoft.com,websites-reference,,root
+blog.selvansoft.com,selvansoft.com,developer,,checked by hand
 www.sentra.io,sentra.io,security-privacy,,root
 o1160911.ingest.us.sentry.io,sentry.io,analytics,,same as existing sentry.io
 o2129.ingest.sentry.io,sentry.io,analytics,,same as existing sentry.io
@@ -1715,15 +1715,15 @@ o4506071217143808.ingest.us.sentry.io,sentry.io,analytics,,same as existing sent
 o4508134825000960.ingest.us.sentry.io,sentry.io,analytics,,same as existing sentry.io
 o77029.ingest.sentry.io,sentry.io,analytics,,same as existing sentry.io
 assets.seobotai.com,seobotai.com,ai,,root
-serverfault.com,serverfault.com,websites-reference,,root
+serverfault.com,serverfault.com,developer,,checked by hand
 oneclient.sfx.ms,sfx.ms,cloud-hosting,,root
 platform-api.sharethis.com,sharethis.com,ads,,root
 clickout.sharethrough.com,sharethrough.com,ads,,root
-img.shields.io,shields.io,app-web-services,,root
+img.shields.io,shields.io,developer,,checked by hand
 shop.app,shop.app,payments-commerce,,root
 showgpt.co,showgpt.co,ai,,root
 image.shutterstock.com,shutterstock.com,payments-commerce,,root
-static.siege-amazon.com,siege-amazon.com,device-browser-app-store,,root
+static.siege-amazon.com,siege-amazon.com,cloud-hosting,,checked by hand
 cdn.sift.com,sift.com,security-privacy,,root
 api3.siftscience.com,siftscience.com,security-privacy,,root
 harvest-media-clips.sinclairstoryline.com,sinclairstoryline.com,streaming,,root
@@ -1735,10 +1735,10 @@ processed-images.sliide.cloud,sliide.cloud,ads,,root
 assets.sliide.com,sliide.com,ads,,root
 payment.smart-glocal.com,smart-glocal.com,payments-commerce,,root
 www.snagajob.com,snagajob.com,websites-reference,,root
-developers.snap.com,snap.com,device-browser-app-store,,root
-snap.com,snap.com,device-browser-app-store,,root
-values.snap.com,snap.com,device-browser-app-store,,root
-www.snap.com,snap.com,device-browser-app-store,,root
+developers.snap.com,snap.com,developer,,checked by hand
+snap.com,snap.com,social,,checked by hand
+values.snap.com,snap.com,social,,checked by hand
+www.snap.com,snap.com,social,,checked by hand
 accounts.snapchat.com,snapchat.com,identity-authentication,,keyword
 click.snapchat.com,snapchat.com,social,,most common for snapchat.com
 help.snapchat.com,snapchat.com,help-support,,keyword
@@ -1754,14 +1754,14 @@ kik.soundcloud.com,soundcloud.com,streaming,,root
 www.speedguide.net,speedguide.net,dns-network,,root
 storm.spicegems.org,spicegems.org,app-web-services,,root
 spyse.com,spyse.com,security-privacy,,root
-images-na.ssl-images-amazon.com,ssl-images-amazon.com,device-browser-app-store,,root
-i.sstatic.net,sstatic.net,websites-reference,,root
-apple.stackexchange.com,stackexchange.com,websites-reference,,root
-stackoverflow.com,stackoverflow.com,websites-reference,,root
+images-na.ssl-images-amazon.com,ssl-images-amazon.com,cloud-hosting,,checked by hand
+i.sstatic.net,sstatic.net,developer,,checked by hand
+apple.stackexchange.com,stackexchange.com,developer,,checked by hand
+stackoverflow.com,stackoverflow.com,developer,,checked by hand
 cdn1.stamped.io,stamped.io,payments-commerce,,root
 stamped.io,stamped.io,payments-commerce,,root
-assets.hcaptcha.starlink.com,starlink.com,dns-network,,root
-hcaptcha.starlink.com,starlink.com,dns-network,,root
+assets.hcaptcha.starlink.com,starlink.com,security-privacy,,checked by hand
+hcaptcha.starlink.com,starlink.com,security-privacy,,checked by hand
 starlink.com,starlink.com,dns-network,,root
 res.public.onecdn.static.microsoft,static.microsoft,productivity,,root
 static.photos,static.photos,cloud-hosting,,root
@@ -1781,8 +1781,8 @@ events.swishapps.ai,swishapps.ai,app-web-services,,root
 sports.swishapps.ai,swishapps.ai,app-web-services,,root
 static-config.swishapps.ai,swishapps.ai,app-web-services,,root
 swish-static.swishapps.ai,swishapps.ai,app-web-services,,root
-symbl-cdn.com,symbl-cdn.com,cloud-hosting,,root
-symbl.cc,symbl.cc,websites-reference,,root
+symbl-cdn.com,symbl-cdn.com,developer,,checked by hand
+symbl.cc,symbl.cc,developer,,checked by hand
 t.co,t.co,social,,root
 t.me,t.me,messaging,,root
 cdn.taboola.com,taboola.com,ads,,root
@@ -1828,12 +1828,12 @@ test.nextdns,test.nextdns,,invalid,no real TLD (NextDNS test host)
 www.textnow.com,textnow.com,messaging,,most common for textnow.com
 assets.thdstatic.com,thdstatic.com,payments-commerce,,root
 dam.thdstatic.com,thdstatic.com,payments-commerce,,root
-theorem.ca,theorem.ca,websites-reference,,root
+theorem.ca,theorem.ca,developer,,checked by hand
 jupiter3.thisvid.com,thisvid.com,streaming,adult,root
 jupiter4.thisvid.com,thisvid.com,streaming,adult,root
 media.thisvid.com,thisvid.com,streaming,adult,root
 thisvid.com,thisvid.com,streaming,adult,root
-sf16-sg.tiktokcdn.com,tiktokcdn.com,device-browser-app-store,,root
+sf16-sg.tiktokcdn.com,tiktokcdn.com,streaming,,checked by hand
 www.time.gov,time.gov,dns-network,,root
 time.is,time.is,dns-network,,root
 tineye.com,tineye.com,app-web-services,,root
@@ -1862,9 +1862,9 @@ help.twitter.com,twitter.com,help-support,,keyword
 mobile.twitter.com,twitter.com,social,,most common for twitter.com
 platform.twitter.com,twitter.com,social,,most common for twitter.com
 www.twitter.com,twitter.com,social,,most common for twitter.com
-opensource.twitter.dev,twitter.dev,social,,root
+opensource.twitter.dev,twitter.dev,developer,,checked by hand
 twstalker.com,twstalker.com,social,,root
-use.typekit.com,typekit.com,analytics,,same as existing typekit.com
+use.typekit.com,typekit.com,cloud-hosting,,checked by hand
 cloud.typography.com,typography.com,cloud-hosting,,root
 help.uber.com,uber.com,help-support,,keyword
 m.uber.com,uber.com,app-web-services,,most common for uber.com
@@ -1892,13 +1892,13 @@ graphql.usercentrics.eu,usercentrics.eu,security-privacy,,root
 uct.service.usercentrics.eu,usercentrics.eu,security-privacy,,root
 v1.api.service.cmp.usercentrics.eu,usercentrics.eu,security-privacy,,root
 web.cmp.usercentrics.eu,usercentrics.eu,security-privacy,,root
-entry1412-jsround3.usercontent.dev,usercontent.dev,cloud-hosting,,root
-entry1415-jsround3.usercontent.dev,usercontent.dev,cloud-hosting,,root
-entry1418-jsround3.usercontent.dev,usercontent.dev,cloud-hosting,,root
+entry1412-jsround3.usercontent.dev,usercontent.dev,developer,,checked by hand
+entry1415-jsround3.usercontent.dev,usercontent.dev,developer,,checked by hand
+entry1418-jsround3.usercontent.dev,usercontent.dev,developer,,checked by hand
 img.utdstc.com,utdstc.com,cloud-hosting,,root
 stc.utdstc.com,utdstc.com,cloud-hosting,,root
-utf8-chartable.de,utf8-chartable.de,websites-reference,,root
-www.utf8-zeichentabelle.de,utf8-zeichentabelle.de,websites-reference,,root
+utf8-chartable.de,utf8-chartable.de,developer,,checked by hand
+www.utf8-zeichentabelle.de,utf8-zeichentabelle.de,developer,,checked by hand
 verifalia.com,verifalia.com,dns-network,,root
 www.videoxx.com,videoxx.com,streaming,adult,root
 play.vidyard.com,vidyard.com,streaming,,root
@@ -1910,16 +1910,16 @@ logs.ads.vungle.com,vungle.com,ads,,root
 4g2.vzwdm.com,vzwdm.com,dns-network,,root
 wo.vzwwo.com,vzwwo.com,dns-network,,root
 s.w-x.co,w-x.co,app-web-services,,root
-jigsaw.w3.org,w3.org,websites-reference,,root
-validator.w3.org,w3.org,websites-reference,,root
-www.w3.org,w3.org,websites-reference,,root
+jigsaw.w3.org,w3.org,developer,,checked by hand
+validator.w3.org,w3.org,developer,,checked by hand
+www.w3.org,w3.org,developer,,checked by hand
 wafris.org,wafris.org,security-privacy,,root
 i5.wal.co,wal.co,app-web-services,,root
 www.walkme.com,walkme.com,help-support,,root
 www.walmart.com,walmart.com,payments-commerce,,checked by hand
 r.wdfl.co,wdfl.co,app-web-services,,root
 weather.com,weather.com,location,,root
-web.dev,web.dev,websites-reference,,root
+web.dev,web.dev,developer,,checked by hand
 webogram.org,webogram.org,messaging,,root
 webogrqm.org,webogrqm.org,,invalid,typo of webogram.org
 cdn.weglot.com,weglot.com,app-web-services,,root
@@ -1938,12 +1938,12 @@ www.whois.com,whois.com,dns-network,,root
 whoisfreaks.com,whoisfreaks.com,dns-network,,root
 whotracks.me,whotracks.me,security-privacy,,root
 www.wikidata.org,wikidata.org,websites-reference,,root
-upload.wikimedia.org,wikimedia.org,identity-authentication,,same as existing wikimedia.org
+upload.wikimedia.org,wikimedia.org,streaming,,checked by hand
 en.wikipedia.org,wikipedia.org,websites-reference,,root
 www.wikipedia.org,wikipedia.org,websites-reference,,root
 www.wikiversity.org,wikiversity.org,websites-reference,,root
-abalegalanswersdata.blob.core.windows.net,windows.net,ai,,same as existing windows.net
-nvlupin.blob.core.windows.net,windows.net,ai,,same as existing windows.net
+abalegalanswersdata.blob.core.windows.net,windows.net,cloud-hosting,,checked by hand
+nvlupin.blob.core.windows.net,windows.net,cloud-hosting,,checked by hand
 tg-game.wizzwoods.com,wizzwoods.com,websites-reference,,root
 wnouedleuwvj.com,wnouedleuwvj.com,ads,dead,no longer resolves; random name registered Feb 2026
 i0.wp.com,wp.com,cloud-hosting,,root
@@ -1952,7 +1952,7 @@ img1.wsimg.com,wsimg.com,cloud-hosting,,root
 img6.wsimg.com,wsimg.com,cloud-hosting,,root
 ads.x.com,x.com,ads,,keyword
 communitynotes.x.com,x.com,social,,most common for x.com
-developer.x.com,x.com,help-support,,keyword
+developer.x.com,x.com,developer,,checked by hand
 grok.x.com,x.com,ai,,checked by hand
 help.x.com,x.com,help-support,,keyword
 mobile.x.com,x.com,social,,most common for x.com
@@ -1960,10 +1960,10 @@ upload.x.com,x.com,social,,most common for x.com
 www.x.com,x.com,social,,most common for x.com
 x.om,x.om,,invalid,typo of x.com
 x7i0.com,x7i0.com,ads,,ad script on piracy streaming sites (urlscan)
-xahlee.info,xahlee.info,websites-reference,,root
+xahlee.info,xahlee.info,developer,,checked by hand
 xcancel.com,xcancel.com,social,,root
 xcqncel.com,xcqncel.com,,invalid,typo of xcancel.com
-cloudmetrics.xenforo.com,xenforo.com,social,,root
+cloudmetrics.xenforo.com,xenforo.com,analytics,,checked by hand
 xenforo.com,xenforo.com,social,,root
 assets.xfinity.com,xfinity.com,dns-network,,root
 www.xfinity.com,xfinity.com,dns-network,,root

@@ -59,7 +59,9 @@ Threads, WhatsApp), Microsoft, Reddit, Snap, X Corp.
 - [x] Check `Remaining_Domains.txt` (2,788 domains) against the site: 767 were already listed, 2,021 are new
 - [x] Put the 2,021 new ones in `_data/uncategorized.csv` with a proposed category, a flag and the reason for the category
 - [ ] Review the proposed categories, then move the domains onto the A–Z and category pages (and into `_data/domains.csv` with an owner)
-- [ ] Decide whether to add a "Websites, News & Reference" category (100 domains proposed for it, listed in `scripts/websites-reference.md`)
+- [x] Add a "Developer Tools & Docs" category (`type/developer/`): 17 domains moved in from Help, Docs & Support and Application & Web Services; 55 new domains proposed for it
+- [ ] Decide what to do with the 68 domains that still have no category (`websites-reference` in the CSV, listed in `scripts/new-categories.md`)
+- [x] Fix the proposed categories that were copied from the wrong part of a root domain (121 changed)
 - [ ] Decide how to list the 850 randomly generated hostnames (`random` flag: DNS-leak test probes, cache nodes), for example as one pattern each instead of every host
 - [x] Check the 24 `unverified` hostnames, on 23 domains (10 domains identified, 6 no longer exist, 7 still unknown)
 - [ ] Drop the `dead` domains and drop the 16 `invalid` ones (typos, not real hostnames)
