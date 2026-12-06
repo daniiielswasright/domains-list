@@ -56,5 +56,6 @@ domains-list/
     ├── productivity/
     ├── security-privacy/
     ├── social/
-    └── streaming/
+    ├── streaming/
+    └── unidentified/
 ```
