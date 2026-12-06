@@ -37,7 +37,7 @@ Threads, WhatsApp), Microsoft, Reddit, Snap, X Corp.
 ## 4. Adult content blocklist
 
 - [ ] Upload the list
-- [ ] Merge in `scripts/adult-additions.txt` (30 entries found in `Remaining_Domains.txt`)
+- [ ] Merge in `scripts/adult-additions.txt` (30 entries found in `Remaining_Domains.txt`); the site's Adult Content category lists every adult domain
 - [ ] Sort it, remove duplicates, publish it
 
 ## 5. Blocklist formats
@@ -46,29 +46,19 @@ Threads, WhatsApp), Microsoft, Reddit, Snap, X Corp.
 - [ ] Add a `blocklists/` page with raw download links
 - [ ] Add short setup instructions for NextDNS and Blokada
 
-## 6. About 1,000 more domains
+## 6. About 1,000 more domains ✅
 
-- [ ] Upload them
-- [ ] Sort each into its letter page and a category
-- [ ] Update the counts, the All page and the totals on the Domains Index and Search page
-- [ ] Re-check that every count matches
+- [x] Upload them (`Remaining_Domains.txt`, see item 7)
+- [x] Sort each into its letter page and a category
+- [x] Update the counts, the All page and the totals on the Domains Index and Search page
+- [x] Re-check that every count matches
 
 ## 7. Uncategorized hostnames
 
-- [ ] Work through the ~530 left over from the working list and give each a category
-- [x] Check `Remaining_Domains.txt` (2,788 domains) against the site: 767 were already listed, 2,021 are new
-- [x] Put the 2,021 new ones in `_data/uncategorized.csv` with a proposed category, a flag and the reason for the category
-- [x] Remove 615 throwaway test hostnames (Google DNS, NextDNS, BrowserLeaks, NordVPN and DNSLeakTest leak tests): 1,406 left
-- [x] Keep all 232 server hostnames in full (YouTube cache, Google download and test servers, adult video CDN)
-- [x] Put network and privacy test tools (leak tests, IP lookups, WHOIS, DNS checkers, URL scanners) in Developer Tools & Docs
-- [ ] Review the proposed categories, then move the domains onto the A–Z and category pages (and into `_data/domains.csv` with an owner)
-- [x] Add a "Developer Tools & Docs" category (`type/developer/`): 17 domains moved in from Help, Docs & Support and Application & Web Services; 124 new domains proposed for it
-- [x] Add an "Adult Content" category (`type/adult/`): 154 domains moved in from Audio, Video & Media, Cloud Hosting and Social; 94 new domains proposed for it
-- [x] Add "News & Reference" (44 new domains) and "Government & Nonprofit" (29 new domains) to the proposals; their pages get created when the new domains go on the site
-- [x] Fix the proposed categories that were copied from the wrong part of a root domain (121 changed)
-- [x] Check the 24 `unverified` hostnames, on 23 domains (10 domains identified, 6 no longer exist, 7 still unknown)
-- [ ] Drop the `dead` domains and drop the 16 `invalid` ones (typos, not real hostnames)
-- [x] Collect the 93 `adult` domains for the adult content blocklist: 30 entries in `scripts/adult-additions.txt` (item 4)
+- [ ] Work through the ~530 left over from the working list and give each a category (file not uploaded yet)
+- [x] `Remaining_Domains.txt` (2,788 domains): 767 were already listed; 615 throwaway test hostnames removed; 22 typos and dead domains dropped (kept in `scripts/dropped-domains.csv`); **1,384 added** to the site with an owner and a category
+- [x] New categories: Adult Content, Developer Tools & Docs, Government & Nonprofit, News & Reference
+- [ ] Check the 7 domains whose purpose is still unclear (cdn.wtf, hrpworld.com, motpaks.com, oojoovae.org, quibey.com, sandclowd.com, sc-jpl.com)
 
 ## 8. "What it does" notes and owner
 

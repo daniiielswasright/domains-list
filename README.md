@@ -46,10 +46,12 @@ domains-list/
     ├── developer/
     ├── device-browser-app-store/
     ├── dns-network/
+    ├── government-nonprofit/
     ├── help-support/
     ├── identity-authentication/
     ├── location/
     ├── messaging/
+    ├── news-reference/
     ├── payments-commerce/
     ├── productivity/
     ├── security-privacy/
