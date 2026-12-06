@@ -2,12 +2,15 @@
 
 From `Remaining_Domains.txt`. Counts are hostnames, grouped by root domain.
 
-## Developer Tools & Docs (55), new category
+## Developer Tools & Docs (124), new category
 
-Code hosting, developer docs, API references, browser and Android source, coding Q&A and online coding tools.
+Code hosting, developer docs, API references, browser and Android source, coding Q&A, online coding tools, and network and privacy test tools (leak tests, IP lookups, WHOIS, DNS checkers, URL scanners).
 
 - android.com: developer.android.com, source.android.com
 - appspot.com: netlog-viewer.appspot.com, web-dot-devsite-v2-prod-3p.appspot.com
+- browserleaks.com: browserleaks.com, tls.browserleaks.com
+- c99.nl: subdomainfinder.c99.nl
+- cfwho.com
 - chrome.com: developer.chrome.com
 - chromestatus.com
 - chromium.org: dev.chromium.org, www.chromium.org
@@ -15,39 +18,77 @@ Code hosting, developer docs, API references, browser and Android source, coding
 - coloroptimizer.com
 - devmodules.com
 - djangoproject.com: docs.djangoproject.com, media.djangoproject.com, static.djangoproject.com, www.djangoproject.com
+- dns-finder.com: ab.dns-finder.com
+- dnschecker.org
+- dnsleaktest.com: dnsleaktest.com, www.dnsleaktest.com
+- easydmarc.com
 - example.org
+- expandurl.net: www.expandurl.net
+- findsubdomains.com
+- fing.com: fing.com, internetcheck.fing.com, www.fing.com
+- fing.io: api.fing.io, cdn.fing.io
 - flagsapi.com
 - freeformatter.com: www.freeformatter.com
 - github.blog
 - github.io: twitterdev.github.io
 - google.com: developers.google.com
 - googlesource.com: chromium.googlesource.com
+- hatching.io
 - hixie.ch: software.hixie.ch
+- hunt.io
+- ipinfo.io: cdn.assets.ipinfo.io, ipinfo.io, website-cdn.assets.ipinfo.io
+- ipleak.net: fallback-ipv4.ipleak.net, ipleak.net, ipv4.ipleak.net, ipv6.ipleak.net
+- iplocation.io: dns.iplocation.io, ip.iplocation.io, iplocation.io, ipv6.iplocation.io, iwhor.iplocation.io, static.iplocation.io
+- iplocation.net: cdn.iplocation.net, www.iplocation.net
 - jvns.ca: dns-lookup.jvns.ca
 - momentjs.com
 - mozgcp.net: treestatus.prod.lando.prod.cloudops.mozgcp.net
 - mozilla.org: hg-edge.mozilla.org, treeherder.mozilla.org
 - mrcoles.com
+- mxtoolbox.com: api.mxtoolbox.com, auth.mxtoolbox.com, images.mxtoolbox.com, mxtoolbox.com
+- myip.ms: geo.myip.ms, lastvisit.myip.ms, myip.ms
+- nmap.online
+- nmap.org
+- nslookup.io: www.nslookup.io
 - onlinetools.com
+- pagepeeker.com: api.pagepeeker.com
 - parseurlonline.com
+- pentest-tools.com
+- pentestpad.com: www.pentestpad.com
+- port.tools
 - regex101.com
 - repology.org
 - selvansoft.com: blog.selvansoft.com
 - serverfault.com
 - shields.io: img.shields.io
 - snap.com: developers.snap.com
+- speedguide.net: www.speedguide.net
+- spyse.com
 - sstatic.net: i.sstatic.net
 - stackexchange.com: apple.stackexchange.com
 - stackoverflow.com
 - symbl-cdn.com
 - symbl.cc
+- techlockdown.com: cdn.techlockdown.com, www.techlockdown.com
 - theorem.ca
+- time.is
+- tria.ge
 - twitter.dev: opensource.twitter.dev
+- unshorten.it
+- unshorten.me
+- urlscan.io
 - usercontent.dev: entry1412-jsround3.usercontent.dev, entry1415-jsround3.usercontent.dev, entry1418-jsround3.usercontent.dev
 - utf8-chartable.de
 - utf8-zeichentabelle.de: www.utf8-zeichentabelle.de
+- verifalia.com
 - w3.org: jigsaw.w3.org, validator.w3.org, www.w3.org
 - web.dev
+- whatismyip.com: api.whatismyip.com, apiv6.whatismyip.com, www.whatismyip.com
+- whatismyipaddress.com: ds6.probe.whatismyipaddress.com, map1.whatismyipaddress.com, whatismyipaddress.com
+- whatsmydns.net: www.whatsmydns.net
+- wheregoes.com
+- whois.com: assets.whois.com, shop.whois.com, www.whois.com
+- whoisfreaks.com
 - x.com: developer.x.com
 - xahlee.info
 
