@@ -77,7 +77,7 @@ ip407877969.ahcdn.com,ahcdn.com,streaming,random;adult,same as existing ahcdn.co
 ip437127901.ahcdn.com,ahcdn.com,streaming,random;adult,same as existing ahcdn.com
 ip59439325.ahcdn.com,ahcdn.com,streaming,random;adult,same as existing ahcdn.com
 cedexis-test.akamaized.net,akamaized.net,cloud-hosting,,root
-c.albss.com,albss.com,cloud-hosting,unverified,root
+c.albss.com,albss.com,analytics,,seen on Shopify stores such as fashionnova.com (urlscan)
 2bdid0vsm6-dsn.algolia.net,algolia.net,app-web-services,,root
 firefox-settings-attachments.cdn.allizom.org,allizom.org,device-browser-app-store,,root
 firefox.settings.services.allizom.org,allizom.org,device-browser-app-store,,root
@@ -123,7 +123,7 @@ b.applovin.com,applovin.com,ads,,same as existing applovin.com
 d.applvn.com,applvn.com,ads,,root
 ms.applvn.com,applvn.com,ads,,root
 rt.applvn.com,applvn.com,ads,,root
-track.applysavings.com,applysavings.com,ads,unverified,root
+track.applysavings.com,applysavings.com,ads,,lead-generation tracking on federalhomerelief.com (urlscan)
 banner.appsflyer.com,appsflyer.com,analytics,,same as existing appsflyer.com
 8q97nr-cdn-settings.appsflyersdk.com,appsflyersdk.com,analytics,,same as existing appsflyersdk.com
 cdn-settings.appsflyersdk.com,appsflyersdk.com,analytics,,same as existing appsflyersdk.com
@@ -194,10 +194,10 @@ manifest.prod.boltdns.net,boltdns.net,streaming,,root
 maxcdn.bootstrapcdn.com,bootstrapcdn.com,cloud-hosting,,root
 stackpath.bootstrapcdn.com,bootstrapcdn.com,cloud-hosting,,root
 static-resources.botnot.io,botnot.io,app-web-services,,root
-bqdqbfiyccvt.com,bqdqbfiyccvt.com,ads,unverified,root
+bqdqbfiyccvt.com,bqdqbfiyccvt.com,ads,dead,no longer resolves; random name registered Feb 2026
 www.bramptonlibrary.ca,bramptonlibrary.ca,websites-reference,,root
 www.branah.com,branah.com,websites-reference,,root
-obs.sd559908.js.brandsmat.com,brandsmat.com,ads,unverified,root
+obs.sd559908.js.brandsmat.com,brandsmat.com,ads,,"ads on parked domains (urlscan, Above.com)"
 analytics.brave.com,brave.com,device-browser-app-store,,root
 brave.com,brave.com,device-browser-app-store,,root
 cdn.search.brave.com,brave.com,device-browser-app-store,,root
@@ -392,7 +392,7 @@ civitai.com,civitai.com,ai,,root
 image-b2.civitai.com,civitai.com,ai,,root
 image.civitai.com,civitai.com,ai,,root
 search-new.civitai.com,civitai.com,ai,,root
-cjvplwnfacl.com,cjvplwnfacl.com,ads,unverified,root
+cjvplwnfacl.com,cjvplwnfacl.com,ads,dead,no longer resolves; random name registered Feb 2026
 www.clarity.ms,clarity.ms,analytics,,root
 outlook.cloud.microsoft,cloud.microsoft,productivity,,root
 cf-assets.www.cloudflare.com,cloudflare.com,dns-network,,most common for cloudflare.com
@@ -445,11 +445,11 @@ d.com,d.com,,invalid,bare test domain
 darkfans.com,darkfans.com,streaming,adult,root
 datadome.co,datadome.co,security-privacy,,root
 js.datadome.co,datadome.co,security-privacy,,root
-dd133.com,dd133.com,ads,unverified,root
+dd133.com,dd133.com,ads,,ad script on file-hosting and piracy sites (urlscan)
 tag.demandbase.com,demandbase.com,ads,,root
 block-test.developerdan.com,developerdan.com,security-privacy,,root
 www.github.developerdan.com,developerdan.com,security-privacy,,root
-devmodules.com,devmodules.com,app-web-services,unverified,root
+devmodules.com,devmodules.com,websites-reference,,software studio website (urlscan)
 dap.digitalgov.gov,digitalgov.gov,websites-reference,,root
 cdn-amer-prod.digitalturbine.com,digitalturbine.com,ads,,same as existing digitalturbine.com
 ignite-ui-webview.digitalturbine.com,digitalturbine.com,ads,,same as existing digitalturbine.com
@@ -1364,7 +1364,7 @@ munchkin.marketo.net,marketo.net,ads,,root
 cdn.materialdesignicons.com,materialdesignicons.com,cloud-hosting,,root
 m.media-amazon.com,media-amazon.com,device-browser-app-store,,root
 mcd270n34363.karere.mega.nz,mega.nz,messaging,,most common for mega.nz
-server.megabrain.co,megabrain.co,analytics,unverified,root
+server.megabrain.co,megabrain.co,ads,,"Kontext, an ad platform for AI apps (urlscan)"
 wc.meson.ai,meson.ai,ai,,root
 tracker.metricool.com,metricool.com,analytics,,root
 auth.copilot.microsoft.com,microsoft.com,identity-authentication,,keyword
@@ -1410,7 +1410,7 @@ support.mysudo.com,mysudo.com,messaging,,root
 apps.mzstatic.com,mzstatic.com,device-browser-app-store,,same as existing mzstatic.com
 nastykinkpigs.com,nastykinkpigs.com,streaming,adult,root
 www.secnav.navy.mil,navy.mil,websites-reference,,root
-nearby.pw,nearby.pw,dns-network,unverified,root
+nearby.pw,nearby.pw,dns-network,dead,no longer resolves
 aefd.nelreports.net,nelreports.net,analytics,,root
 searx.neocities.org,neocities.org,cloud-hosting,,root
 3xv7fu3z8yim1bz9jt1v7ro7-wpengine.netdna-ssl.com,netdna-ssl.com,cloud-hosting,,root
@@ -1579,15 +1579,15 @@ octocaptcha.com,octocaptcha.com,security-privacy,,root
 substrate.office.com,office.com,productivity,,root
 outlook.office365.com,office365.com,productivity,,root
 a.omappapi.com,omappapi.com,app-web-services,,root
-matcher.onecoolweb.com,onecoolweb.com,ads,unverified,root
+matcher.onecoolweb.com,onecoolweb.com,ads,dead,no longer resolves
 privacyportal-in-cdn.onetrust.com,onetrust.com,security-privacy,,same as existing onetrust.com
 privacyportal-in.onetrust.com,onetrust.com,security-privacy,,same as existing onetrust.com
 onlinetools.com,onlinetools.com,websites-reference,,root
 support.onsip.com,onsip.com,messaging,,root
 cn-dc1.oojoovae.org,oojoovae.org,dns-network,unverified,root
 openai.com,openai.com,ai,,most common for openai.com
-a.opoxv.com,opoxv.com,ads,unverified,root
-s.opoxv.com,opoxv.com,ads,unverified,root
+a.opoxv.com,opoxv.com,ads,,ad script on gambling sites (urlscan)
+s.opoxv.com,opoxv.com,ads,,ad script on gambling sites (urlscan)
 na.edge.optable.co,optable.co,ads,,root
 optimise.net,optimise.net,ads,,root
 docs.oracle.com,oracle.com,cloud-hosting,,root
@@ -1627,7 +1627,7 @@ cdn.was-1.pipedriveassets.com,pipedriveassets.com,productivity,,root
 www-cms.pipedriveassets.com,pipedriveassets.com,productivity,,root
 plausible.io,plausible.io,analytics,,root
 config.playwire.com,playwire.com,ads,,root
-pnp.directory,pnp.directory,dns-network,unverified,root
+pnp.directory,pnp.directory,websites-reference,,print-and-play board game guides (urlscan)
 kik.pocketarena.com,pocketarena.com,websites-reference,,root
 cdn.porn.biz,porn.biz,streaming,adult,root
 p3.porn.biz,porn.biz,streaming,adult,root
@@ -1856,7 +1856,7 @@ cdn.tsyndicate.com,tsyndicate.com,ads,adult,root
 lcdn.tsyndicate.com,tsyndicate.com,ads,adult,root
 tsyndicate.com,tsyndicate.com,ads,adult,root
 www.twaino.com,twaino.com,social,,root
-ad.twinrdengine.com,twinrdengine.com,ads,unverified,root
+ad.twinrdengine.com,twinrdengine.com,ads,adult,ad script on adult sites (urlscan)
 blog.twitter.com,twitter.com,social,,most common for twitter.com
 help.twitter.com,twitter.com,help-support,,keyword
 mobile.twitter.com,twitter.com,social,,most common for twitter.com
@@ -1945,7 +1945,7 @@ www.wikiversity.org,wikiversity.org,websites-reference,,root
 abalegalanswersdata.blob.core.windows.net,windows.net,ai,,same as existing windows.net
 nvlupin.blob.core.windows.net,windows.net,ai,,same as existing windows.net
 tg-game.wizzwoods.com,wizzwoods.com,websites-reference,,root
-wnouedleuwvj.com,wnouedleuwvj.com,ads,unverified,root
+wnouedleuwvj.com,wnouedleuwvj.com,ads,dead,no longer resolves; random name registered Feb 2026
 i0.wp.com,wp.com,cloud-hosting,,root
 i1.wp.com,wp.com,cloud-hosting,,root
 img1.wsimg.com,wsimg.com,cloud-hosting,,root
@@ -1959,7 +1959,7 @@ mobile.x.com,x.com,social,,most common for x.com
 upload.x.com,x.com,social,,most common for x.com
 www.x.com,x.com,social,,most common for x.com
 x.om,x.om,,invalid,typo of x.com
-x7i0.com,x7i0.com,ads,unverified,root
+x7i0.com,x7i0.com,ads,,ad script on piracy streaming sites (urlscan)
 xahlee.info,xahlee.info,websites-reference,,root
 xcancel.com,xcancel.com,social,,root
 xcqncel.com,xcqncel.com,,invalid,typo of xcancel.com
@@ -1986,7 +1986,7 @@ static-nss.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
 thumb-v1.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
 thumb-v2.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
 thumb-v5.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
-xnkqsedyn.com,xnkqsedyn.com,ads,unverified,root
+xnkqsedyn.com,xnkqsedyn.com,ads,dead,no longer resolves; random name registered Feb 2026
 hls-cdn77.xnxx-cdn.com,xnxx-cdn.com,streaming,adult,same as existing xnxx-cdn.com
 thumbs-gcore.xnxx-cdn.com,xnxx-cdn.com,streaming,adult,same as existing xnxx-cdn.com
 www.xnxx.com,xnxx.com,streaming,adult,root

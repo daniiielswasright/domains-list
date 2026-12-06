@@ -1,6 +1,6 @@
 # Adult domains found in Remaining_Domains.txt, to merge into the adult content blocklist (ROADMAP item 4).
 # Root domains block every subdomain in NextDNS, Blokada and AdBlock-style lists.
-# 93 hostnames from the file, reduced to 29 entries.
+# 93 hostnames from the file, reduced to 30 entries (plus twinrdengine.com, an adult ad network confirmed later).
 ahcdn.com
 amp-xvideos-com.cdn.ampproject.org
 darkfans.com
@@ -29,4 +29,5 @@ xnxx.com
 xvideos-cdn.com
 xvideos.com
 xvideos.net
+twinrdengine.com
 xxxviijmp.com

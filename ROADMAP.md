@@ -37,7 +37,7 @@ Threads, WhatsApp), Microsoft, Reddit, Snap, X Corp.
 ## 4. Adult content blocklist
 
 - [ ] Upload the list
-- [ ] Merge in `scripts/adult-additions.txt` (29 entries found in `Remaining_Domains.txt`)
+- [ ] Merge in `scripts/adult-additions.txt` (30 entries found in `Remaining_Domains.txt`)
 - [ ] Sort it, remove duplicates, publish it
 
 ## 5. Blocklist formats
@@ -59,10 +59,11 @@ Threads, WhatsApp), Microsoft, Reddit, Snap, X Corp.
 - [x] Check `Remaining_Domains.txt` (2,788 domains) against the site: 767 were already listed, 2,021 are new
 - [x] Put the 2,021 new ones in `_data/uncategorized.csv` with a proposed category, a flag and the reason for the category
 - [ ] Review the proposed categories, then move the domains onto the A–Z and category pages (and into `_data/domains.csv` with an owner)
-- [ ] Decide whether to add a "Websites, News & Reference" category (98 domains proposed for it, listed in `scripts/websites-reference.md`)
+- [ ] Decide whether to add a "Websites, News & Reference" category (100 domains proposed for it, listed in `scripts/websites-reference.md`)
 - [ ] Decide how to list the 850 randomly generated hostnames (`random` flag: DNS-leak test probes, cache nodes), for example as one pattern each instead of every host
-- [ ] Check the 24 `unverified` domains and drop the 16 `invalid` ones (typos, not real hostnames)
-- [x] Collect the 93 `adult` domains for the adult content blocklist: 29 entries in `scripts/adult-additions.txt` (item 4)
+- [x] Check the 24 `unverified` hostnames, on 23 domains (10 domains identified, 6 no longer exist, 7 still unknown)
+- [ ] Drop the `dead` domains and drop the 16 `invalid` ones (typos, not real hostnames)
+- [x] Collect the 93 `adult` domains for the adult content blocklist: 30 entries in `scripts/adult-additions.txt` (item 4)
 
 ## 8. "What it does" notes and owner
 

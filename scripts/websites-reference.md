@@ -1,4 +1,4 @@
-# Domains that don't fit an existing category (98)
+# Domains that don't fit an existing category (100)
 
 From `Remaining_Domains.txt`. Proposed new category: **Websites, News & Reference**.
 Grouped by root domain; counts are hostnames, and the hostnames seen are after the colon.
@@ -49,7 +49,7 @@ Grouped by root domain; counts are hostnames, and the hostnames seen are after t
 - fau.de: ftp.fau.de
 - soscisurvey.de: www.soscisurvey.de
 
-## Developer docs, Q&A & personal sites (22)
+## Developer docs, Q&A & personal sites (23)
 - stackoverflow.com
 - stackexchange.com: apple.stackexchange.com
 - serverfault.com
@@ -67,6 +67,7 @@ Grouped by root domain; counts are hostnames, and the hostnames seen are after t
 - mrcoles.com
 - theorem.ca
 - selvansoft.com: blog.selvansoft.com
+- devmodules.com (software studio)
 
 ## Online tools (6)
 - freeformatter.com: www.freeformatter.com
@@ -81,7 +82,7 @@ Grouped by root domain; counts are hostnames, and the hostnames seen are after t
 - getapp.com: www.getapp.com
 - snagajob.com: www.snagajob.com
 
-## Games, sports & other (8)
+## Games, sports & other (9)
 - pocketarena.com: kik.pocketarena.com
 - wizzwoods.com: tg-game.wizzwoods.com (Telegram game)
 - nocompromisegaming.com: www.nocompromisegaming.com
@@ -90,6 +91,7 @@ Grouped by root domain; counts are hostnames, and the hostnames seen are after t
 - instawell.com: static-1.instawell.com
 - freeguides.com: www.freeguides.com
 - zipthelake.com
+- pnp.directory (print-and-play board game guides)
 
 ## Not sure what these are (3)
 - hrpworld.com: www.hrpworld.com
