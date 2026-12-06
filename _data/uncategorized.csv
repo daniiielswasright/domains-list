@@ -1,16 +1,16 @@
 domain,root,proposed_category,flags,basis
 benchmark.1e100cdn.net,1e100cdn.net,cloud-hosting,,root
-1in6.org,1in6.org,websites-reference,,root
+1in6.org,1in6.org,government-nonprofit,,new category
 lexicon.33across.com,33across.com,ads,,root
 sdk.51.la,51.la,analytics,,root
 7tcuoi57curagdk7nsvmzedcxgwlrq2d6jach4ksa3vj72uxrzadmqqd.onion,7tcuoi57curagdk7nsvmzedcxgwlrq2d6jach4ksa3vj72uxrzadmqqd.onion,,invalid,"Tor .onion address, not reachable via DNS"
 prod.cm.publishers.advertising.a2z.com,a2z.com,ads,,same as existing a2z.com
 redirect.prod.experiment.routing.cloudfront.aws.a2z.com,a2z.com,ads,,same as existing a2z.com
-www.abafreelegalanswers.org,abafreelegalanswers.org,websites-reference,,root
+www.abafreelegalanswers.org,abafreelegalanswers.org,government-nonprofit,,new category
 about.google,about.google,help-support,,checked by hand
 cdn.accessibly.app,accessibly.app,app-web-services,,checked by hand
-action.aclu.org,aclu.org,websites-reference,,root
-static.aclu.org,aclu.org,websites-reference,,root
+action.aclu.org,aclu.org,government-nonprofit,,new category
+static.aclu.org,aclu.org,government-nonprofit,,new category
 ad-delivery.net,ad-delivery.net,ads,,root
 a.ad.gt,ad.gt,ads,,root
 id.hadron.ad.gt,ad.gt,ads,,root
@@ -44,38 +44,38 @@ ap-oversea2.agora.io,agora.io,messaging,,root
 ap1-oversea-ipv6.agora.io,agora.io,messaging,,root
 report-oversea.agora.io,agora.io,messaging,,root
 report-oversea2.agora.io,agora.io,messaging,,root
-ip107966720.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip107967175.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip219409622.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip219431357.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip225236237.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip230613647.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip230614840.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip230614992.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip250112192.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip250112231.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip260052211.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip284921636.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip329710238.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip375893728.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip385147820.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip385154052.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip386069850.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip386071497.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip386072388.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip386075746.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip386079267.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip386080058.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip386080713.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip386099138.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip386099143.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip386099543.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip396430883.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip396432159.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip396432223.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip407877969.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip437127901.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
-ip59439325.ahcdn.com,ahcdn.com,streaming,adult,same as existing ahcdn.com
+ip107966720.ahcdn.com,ahcdn.com,adult,adult,new category
+ip107967175.ahcdn.com,ahcdn.com,adult,adult,new category
+ip219409622.ahcdn.com,ahcdn.com,adult,adult,new category
+ip219431357.ahcdn.com,ahcdn.com,adult,adult,new category
+ip225236237.ahcdn.com,ahcdn.com,adult,adult,new category
+ip230613647.ahcdn.com,ahcdn.com,adult,adult,new category
+ip230614840.ahcdn.com,ahcdn.com,adult,adult,new category
+ip230614992.ahcdn.com,ahcdn.com,adult,adult,new category
+ip250112192.ahcdn.com,ahcdn.com,adult,adult,new category
+ip250112231.ahcdn.com,ahcdn.com,adult,adult,new category
+ip260052211.ahcdn.com,ahcdn.com,adult,adult,new category
+ip284921636.ahcdn.com,ahcdn.com,adult,adult,new category
+ip329710238.ahcdn.com,ahcdn.com,adult,adult,new category
+ip375893728.ahcdn.com,ahcdn.com,adult,adult,new category
+ip385147820.ahcdn.com,ahcdn.com,adult,adult,new category
+ip385154052.ahcdn.com,ahcdn.com,adult,adult,new category
+ip386069850.ahcdn.com,ahcdn.com,adult,adult,new category
+ip386071497.ahcdn.com,ahcdn.com,adult,adult,new category
+ip386072388.ahcdn.com,ahcdn.com,adult,adult,new category
+ip386075746.ahcdn.com,ahcdn.com,adult,adult,new category
+ip386079267.ahcdn.com,ahcdn.com,adult,adult,new category
+ip386080058.ahcdn.com,ahcdn.com,adult,adult,new category
+ip386080713.ahcdn.com,ahcdn.com,adult,adult,new category
+ip386099138.ahcdn.com,ahcdn.com,adult,adult,new category
+ip386099143.ahcdn.com,ahcdn.com,adult,adult,new category
+ip386099543.ahcdn.com,ahcdn.com,adult,adult,new category
+ip396430883.ahcdn.com,ahcdn.com,adult,adult,new category
+ip396432159.ahcdn.com,ahcdn.com,adult,adult,new category
+ip396432223.ahcdn.com,ahcdn.com,adult,adult,new category
+ip407877969.ahcdn.com,ahcdn.com,adult,adult,new category
+ip437127901.ahcdn.com,ahcdn.com,adult,adult,new category
+ip59439325.ahcdn.com,ahcdn.com,adult,adult,new category
 cedexis-test.akamaized.net,akamaized.net,analytics,,checked by hand
 c.albss.com,albss.com,analytics,,seen on Shopify stores such as fashionnova.com (urlscan)
 2bdid0vsm6-dsn.algolia.net,algolia.net,app-web-services,,root
@@ -99,10 +99,10 @@ ppl-ai-code-interpreter-files.s3.amazonaws.com,amazonaws.com,cloud-hosting,,most
 ppl-ai-public.s3.amazonaws.com,amazonaws.com,cloud-hosting,,most common for amazonaws.com
 s3.eu-west-1.amazonaws.com,amazonaws.com,cloud-hosting,,most common for amazonaws.com
 cdn.amcharts.com,amcharts.com,app-web-services,,root
-www.americanbar.org,americanbar.org,websites-reference,,root
+www.americanbar.org,americanbar.org,government-nonprofit,,new category
 api.lab.amplitude.com,amplitude.com,analytics,,same as existing amplitude.com
 flag.lab.amplitude.com,amplitude.com,analytics,,same as existing amplitude.com
-amp-xvideos-com.cdn.ampproject.org,ampproject.org,cloud-hosting,adult,most common for ampproject.org
+amp-xvideos-com.cdn.ampproject.org,ampproject.org,adult,adult,new category
 emteria-com.cdn.ampproject.org,ampproject.org,cloud-hosting,,most common for ampproject.org
 www-cbsnews-com.cdn.ampproject.org,ampproject.org,cloud-hosting,,most common for ampproject.org
 www-psychologytoday-com.cdn.ampproject.org,ampproject.org,cloud-hosting,,most common for ampproject.org
@@ -144,20 +144,20 @@ web-dot-devsite-v2-prod-3p.appspot.com,appspot.com,developer,,checked by hand
 api.apptentive.com,apptentive.com,help-support,,root
 cdn.arcade.software,arcade.software,app-web-services,,root
 demo.arcade.software,arcade.software,app-web-services,,root
-apollo.archive.org,archive.org,websites-reference,,root
-archive.org,archive.org,websites-reference,,root
-athena.archive.org,archive.org,websites-reference,,root
-wayback-api.archive.org,archive.org,websites-reference,,root
-web-static.archive.org,archive.org,websites-reference,,root
-web.archive.org,archive.org,websites-reference,,root
+apollo.archive.org,archive.org,news-reference,,new category
+archive.org,archive.org,news-reference,,new category
+athena.archive.org,archive.org,news-reference,,new category
+wayback-api.archive.org,archive.org,news-reference,,new category
+web-static.archive.org,archive.org,news-reference,,new category
+web.archive.org,archive.org,news-reference,,new category
 rdap-bootstrap.arin.net,arin.net,dns-network,,checked by hand
 rdap.arin.net,arin.net,dns-network,,checked by hand
 search.arin.net,arin.net,dns-network,,checked by hand
 whois.arin.net,arin.net,dns-network,,checked by hand
 www.arin.net,arin.net,dns-network,,checked by hand
 github-api.arkoselabs.com,arkoselabs.com,security-privacy,,root
-arxiv.org,arxiv.org,websites-reference,,root
-static.arxiv.org,arxiv.org,websites-reference,,root
+arxiv.org,arxiv.org,news-reference,,new category
+static.arxiv.org,arxiv.org,news-reference,,new category
 assetsconfigcdn.org,assetsconfigcdn.org,app-web-services,,root
 ds-cdn.prod-east.frontend.public.atl-paas.net,atl-paas.net,productivity,,root
 q7qtb4pt5dq3.statuspage.io.atlaq.com,atlaq.com,help-support,,root
@@ -175,7 +175,7 @@ easygdpr.b-cdn.net,b-cdn.net,cloud-hosting,,most common for b-cdn.net
 bettergpt.chat,bettergpt.chat,ai,,root
 beyondwickedmapping.org,beyondwickedmapping.org,location,,root
 match.prod.bidr.io,bidr.io,ads,,root
-bigdig.energy,bigdig.energy,websites-reference,,root
+bigdig.energy,bigdig.energy,news-reference,,new category
 www.bing.com,bing.com,app-web-services,,checked by hand
 blogapp.bitdefender.com,bitdefender.com,security-privacy,,root
 sstats.bitdefender.com,bitdefender.com,security-privacy,,root
@@ -195,8 +195,8 @@ maxcdn.bootstrapcdn.com,bootstrapcdn.com,cloud-hosting,,root
 stackpath.bootstrapcdn.com,bootstrapcdn.com,cloud-hosting,,root
 static-resources.botnot.io,botnot.io,app-web-services,,root
 bqdqbfiyccvt.com,bqdqbfiyccvt.com,ads,dead,no longer resolves; random name registered Feb 2026
-www.bramptonlibrary.ca,bramptonlibrary.ca,websites-reference,,root
-www.branah.com,branah.com,websites-reference,,root
+www.bramptonlibrary.ca,bramptonlibrary.ca,government-nonprofit,,new category
+www.branah.com,branah.com,news-reference,,new category
 obs.sd559908.js.brandsmat.com,brandsmat.com,ads,,"ads on parked domains (urlscan, Above.com)"
 analytics.brave.com,brave.com,analytics,,checked by hand
 brave.com,brave.com,device-browser-app-store,,root
@@ -221,12 +221,12 @@ c.gle,c.gle,app-web-services,,root
 subdomainfinder.c99.nl,c99.nl,developer,,network and privacy test tool
 assets.calendly.com,calendly.com,productivity,,root
 cancelx.com,cancelx.com,security-privacy,,root
-assets.capterra.com,capterra.com,websites-reference,,root
-reviews-badge.capterra.com,capterra.com,websites-reference,,root
+assets.capterra.com,capterra.com,news-reference,,new category
+reviews-badge.capterra.com,capterra.com,news-reference,,new category
 internal.cashappapi.com,cashappapi.com,payments-commerce,,root
-cdn.cbd.int,cbd.int,websites-reference,,root
-media.ccc.de,ccc.de,websites-reference,,root
-static.media.ccc.de,ccc.de,websites-reference,,root
+cdn.cbd.int,cbd.int,government-nonprofit,,new category
+media.ccc.de,ccc.de,government-nonprofit,,new category
+static.media.ccc.de,ccc.de,government-nonprofit,,new category
 appleid.cdn-apple.com,cdn-apple.com,identity-authentication,,checked by hand
 applepay.cdn-apple.com,cdn-apple.com,payments-commerce,,checked by hand
 mediaservices.cdn-apple.com,cdn-apple.com,streaming,,checked by hand
@@ -242,11 +242,11 @@ fastly.cedexis-test.com,cedexis-test.com,analytics,,root
 p29.cedexis-test.com,cedexis-test.com,analytics,,root
 p36.cedexis-test.com,cedexis-test.com,analytics,,root
 www.cedexis.com,cedexis.com,analytics,,root
-catalogue.ceh.ac.uk,ceh.ac.uk,websites-reference,,root
+catalogue.ceh.ac.uk,ceh.ac.uk,government-nonprofit,,new category
 cfwho.com,cfwho.com,developer,,network and privacy test tool
 assets.chapturist.com,chapturist.com,analytics,,root
 realtime.chatgpt.com,chatgpt.com,ai,,same as existing chatgpt.com
-chicagoreader.com,chicagoreader.com,websites-reference,,root
+chicagoreader.com,chicagoreader.com,news-reference,,new category
 chimpstatic.com,chimpstatic.com,ads,,root
 www.chinageo.com.cn,chinageo.com.cn,location,,root
 developer.chrome.com,chrome.com,developer,,checked by hand
@@ -312,7 +312,7 @@ image.crisp.chat,crisp.chat,help-support,,root
 images.ctfassets.net,ctfassets.net,cloud-hosting,,root
 assets.customer.io,customer.io,messaging,,root
 d.com,d.com,,invalid,bare test domain
-darkfans.com,darkfans.com,streaming,adult,root
+darkfans.com,darkfans.com,adult,adult,new category
 datadome.co,datadome.co,security-privacy,,root
 js.datadome.co,datadome.co,security-privacy,,root
 dd133.com,dd133.com,ads,,ad script on file-hosting and piracy sites (urlscan)
@@ -320,7 +320,7 @@ tag.demandbase.com,demandbase.com,ads,,root
 block-test.developerdan.com,developerdan.com,security-privacy,,root
 www.github.developerdan.com,developerdan.com,security-privacy,,root
 devmodules.com,devmodules.com,developer,,checked by hand
-dap.digitalgov.gov,digitalgov.gov,websites-reference,,root
+dap.digitalgov.gov,digitalgov.gov,government-nonprofit,,new category
 cdn-amer-prod.digitalturbine.com,digitalturbine.com,ads,,same as existing digitalturbine.com
 ignite-ui-webview.digitalturbine.com,digitalturbine.com,ads,,same as existing digitalturbine.com
 global.discourse-cdn.com,discourse-cdn.com,help-support,,same as existing discourse-cdn.com
@@ -341,7 +341,7 @@ dnschecker.org,dnschecker.org,developer,,network and privacy test tool
 support.dnsimple.com,dnsimple.com,help-support,,checked by hand
 dnsleaktest.com,dnsleaktest.com,developer,,network and privacy test tool
 www.dnsleaktest.com,dnsleaktest.com,developer,,network and privacy test tool
-img.doppiocdn.com,doppiocdn.com,streaming,adult,same as existing doppiocdn.com
+img.doppiocdn.com,doppiocdn.com,adult,adult,new category
 adclick.g.doubleclick.net,doubleclick.net,ads,,same as existing doubleclick.net
 pub.doubleverify.com,doubleverify.com,ads,,root
 delivers.dtignite.com,dtignite.com,ads,,root
@@ -350,13 +350,13 @@ privacy.dutchie.com,dutchie.com,security-privacy,,keyword
 easydmarc.com,easydmarc.com,developer,,network and privacy test tool
 essl-cdxs.edgekey.net,edgekey.net,cloud-hosting,,root
 assets.eero.com,eero.com,dns-network,,root
-act.eff.org,eff.org,security-privacy,,root
-anon-stats.eff.org,eff.org,security-privacy,,root
-eff.org,eff.org,security-privacy,,root
-supporters.eff.org,eff.org,security-privacy,,root
-www.eff.org,eff.org,security-privacy,,root
+act.eff.org,eff.org,government-nonprofit,,new category
+anon-stats.eff.org,eff.org,government-nonprofit,,new category
+eff.org,eff.org,government-nonprofit,,new category
+supporters.eff.org,eff.org,government-nonprofit,,new category
+www.eff.org,eff.org,government-nonprofit,,new category
 npm.elemecdn.com,elemecdn.com,cloud-hosting,,root
-beconnected.esafety.gov.au,esafety.gov.au,websites-reference,,root
+beconnected.esafety.gov.au,esafety.gov.au,government-nonprofit,,new category
 esm.sh,esm.sh,cloud-hosting,,root
 cdn-api.ethyca.com,ethyca.com,security-privacy,,root
 lb.eu-1-id5-sync.com,eu-1-id5-sync.com,ads,,root
@@ -365,14 +365,14 @@ reports.exodus-privacy.eu.org,eu.org,security-privacy,,checked by hand
 pixel.everesttech.net,everesttech.net,ads,,root
 static.everyaction.com,everyaction.com,messaging,,root
 example.org,example.org,developer,,checked by hand
-ads.exoclick.com,exoclick.com,ads,adult,root
+ads.exoclick.com,exoclick.com,adult,adult,new category
 www.expandurl.net,expandurl.net,developer,,network and privacy test tool
 f-droid.org,f-droid.org,device-browser-app-store,,root
 search.f-droid.org,f-droid.org,device-browser-app-store,,root
 www.facebook.com,facebook.com,social,,most common for facebook.com
 google-ohttp-relay-safebrowsing.fastly-edge.com,fastly-edge.com,security-privacy,,same as existing fastly-edge.com
 cartodb-basemaps-a.freetls.fastly.net,fastly.net,cloud-hosting,,most common for fastly.net
-ftp.fau.de,fau.de,websites-reference,,root
+ftp.fau.de,fau.de,government-nonprofit,,new category
 featureassets.org,featureassets.org,app-web-services,,root
 findsubdomains.com,findsubdomains.com,developer,,network and privacy test tool
 fing.com,fing.com,developer,,network and privacy test tool
@@ -395,20 +395,20 @@ app.framerstatic.com,framerstatic.com,cloud-hosting,,root
 framerusercontent.com,framerusercontent.com,cloud-hosting,,root
 global.frcapi.com,frcapi.com,security-privacy,,root
 www.freeformatter.com,freeformatter.com,developer,,checked by hand
-www.freeguides.com,freeguides.com,websites-reference,,root
+www.freeguides.com,freeguides.com,news-reference,,new category
 freehuides.cc,freehuides.cc,,invalid,likely typo of freeguides
-georgia.freelegalanswers.org,freelegalanswers.org,websites-reference,,root
+georgia.freelegalanswers.org,freelegalanswers.org,government-nonprofit,,new category
 edge.fullstory.com,fullstory.com,analytics,,root
 rs.fullstory.com,fullstory.com,analytics,,root
 app.fusebox.fm,fusebox.fm,streaming,,root
 cdn.fuseplatform.net,fuseplatform.net,app-web-services,,root
 www.futurepedia.io,futurepedia.io,ai,,root
-www.g2.com,g2.com,websites-reference,,root
+www.g2.com,g2.com,news-reference,,new category
 tracking.g2crowd.com,g2crowd.com,analytics,,root
 assets.gcore.pro,gcore.pro,cloud-hosting,,root
 gemini.google,gemini.google,ai,,root
 tag.getamigo.io,getamigo.io,analytics,,root
-www.getapp.com,getapp.com,websites-reference,,root
+www.getapp.com,getapp.com,news-reference,,new category
 static.getclicky.com,getclicky.com,analytics,,root
 shopify-gtm-suite.getelevar.com,getelevar.com,analytics,,root
 spocs.getpocket.com,getpocket.com,productivity,,root
@@ -645,7 +645,7 @@ secure.gravatar.com,gravatar.com,identity-authentication,,root
 www.gravatar.com,gravatar.com,identity-authentication,,root
 grindr.mobi,grindr.mobi,social,,root
 app.groupattendant.com,groupattendant.com,app-web-services,,root
-edge-hls.growcdnssedge.com,growcdnssedge.com,streaming,adult,root
+edge-hls.growcdnssedge.com,growcdnssedge.com,adult,adult,new category
 encrypted-vtbn0.gstatic.com,gstatic.com,cloud-hosting,,checked by hand
 gstatic.com,gstatic.com,cloud-hosting,,checked by hand
 cdn.gtranslate.net,gtranslate.net,app-web-services,,root
@@ -728,7 +728,7 @@ www.homedepot.com,homedepot.com,payments-commerce,,root
 hoo.be,hoo.be,social,,root
 www.hotels.com,hotels.com,payments-commerce,,root
 anyware.hp.com,hp.com,device-browser-app-store,,root
-www.hrpworld.com,hrpworld.com,websites-reference,unverified,root
+www.hrpworld.com,hrpworld.com,news-reference,unverified,new category
 js.hs-scripts.com,hs-scripts.com,analytics,,root
 forms-na1.hsforms.com,hsforms.com,app-web-services,,root
 forms.hsforms.com,hsforms.com,app-web-services,,root
@@ -747,11 +747,11 @@ data.iana.org,iana.org,dns-network,,root
 busuanzi.ibruce.info,ibruce.info,analytics,,checked by hand
 lookup.icann.org,icann.org,dns-network,,root
 id5-sync.com,id5-sync.com,ads,,root
-standards.ieee.org,ieee.org,websites-reference,,root
+standards.ieee.org,ieee.org,government-nonprofit,,new category
 imagedelivery.net,imagedelivery.net,cloud-hosting,,root
 judgeme-public-images.imgix.net,imgix.net,cloud-hosting,,root
-api.imlazy.ink,imlazy.ink,websites-reference,,root
-cdn.imlazy.ink,imlazy.ink,websites-reference,,root
+api.imlazy.ink,imlazy.ink,news-reference,,new category
+cdn.imlazy.ink,imlazy.ink,news-reference,,new category
 dns.indst.eu,indst.eu,dns-network,,root
 intranet.dns.indst.eu,indst.eu,dns-network,,root
 mail.indst.eu,indst.eu,dns-network,,root
@@ -770,7 +770,7 @@ creators.instagram.com,instagram.com,social,,same as existing instagram.com
 i-fallback.instagram.com,instagram.com,social,,same as existing instagram.com
 l.instagram.com,instagram.com,social,,same as existing instagram.com
 payments-graph.instagram.com,instagram.com,social,,same as existing instagram.com
-static-1.instawell.com,instawell.com,websites-reference,,root
+static-1.instawell.com,instawell.com,news-reference,,new category
 cdn.intelligems.io,intelligems.io,analytics,,root
 api-visitor-analytics.intercom.com,intercom.com,help-support,,root
 www.intercom.com,intercom.com,help-support,,root
@@ -821,13 +821,13 @@ passport.lenovo.com,lenovo.com,device-browser-app-store,,root
 search.leptons.xyz,leptons.xyz,app-web-services,,root
 static.libnet.info,libnet.info,cloud-hosting,,root
 librarycusotmer.org,librarycusotmer.org,,invalid,typo of librarycustomer.org
-email.librarycustomer.org,librarycustomer.org,websites-reference,,root
-librarycustomer.org,librarycustomer.org,websites-reference,,root
-subscriptions.librarycustomer.org,librarycustomer.org,websites-reference,,root
+email.librarycustomer.org,librarycustomer.org,government-nonprofit,,new category
+librarycustomer.org,librarycustomer.org,government-nonprofit,,new category
+subscriptions.librarycustomer.org,librarycustomer.org,government-nonprofit,,new category
 static.libsyn.com,libsyn.com,streaming,,root
 snap.licdn.com,licdn.com,analytics,,checked by hand
 click.liftoff.io,liftoff.io,ads,,root
-lingojam.com,lingojam.com,websites-reference,,root
+lingojam.com,lingojam.com,news-reference,,new category
 link.me,link.me,social,,root
 px.ads.linkedin.com,linkedin.com,ads,,checked by hand
 fpt.live.com,live.com,identity-authentication,,same as existing live.com
@@ -843,14 +843,14 @@ auth.lovable.dev,lovable.dev,ai,,root
 lovable.dev,lovable.dev,ai,,root
 rs.lovable.dev,lovable.dev,ai,,root
 rules.lovable.dev,lovable.dev,ai,,root
-cdn-videos.lpsg.com,lpsg.com,streaming,adult,root
-www.lpsg.com,lpsg.com,streaming,adult,root
+cdn-videos.lpsg.com,lpsg.com,adult,adult,new category
+www.lpsg.com,lpsg.com,adult,adult,new category
 lpcdn.lpsnmedia.net,lpsnmedia.net,help-support,,root
 cdn.lr-ingest.io,lr-ingest.io,analytics,,root
-lsc.gov,lsc.gov,websites-reference,,root
-www.lsc.gov,lsc.gov,websites-reference,,root
-a.magsrv.com,magsrv.com,ads,adult,root
-s.magsrv.com,magsrv.com,ads,adult,root
+lsc.gov,lsc.gov,government-nonprofit,,new category
+www.lsc.gov,lsc.gov,government-nonprofit,,new category
+a.magsrv.com,magsrv.com,adult,adult,new category
+s.magsrv.com,magsrv.com,adult,adult,new category
 form-assets.mailchimp.com,mailchimp.com,messaging,,root
 mailmeteor.com,mailmeteor.com,messaging,,root
 munchkin.marketo.net,marketo.net,ads,,root
@@ -870,11 +870,11 @@ proxima.midjourney.com,midjourney.com,ai,,root
 www.midjourney.com,midjourney.com,ai,,root
 mintcdn.com,mintcdn.com,cloud-hosting,,root
 d-ipv6.mmapiws.com,mmapiws.com,app-web-services,,root
-thumb.live.mmcdn.com,mmcdn.com,streaming,adult,root
-mocoshow.com,mocoshow.com,websites-reference,,root
+thumb.live.mmcdn.com,mmcdn.com,adult,adult,new category
+mocoshow.com,mocoshow.com,news-reference,,new category
 eventfnt-us.dsp-api.moloco.com,moloco.com,ads,,same as existing moloco.com
 momentjs.com,momentjs.com,developer,,checked by hand
-motpaks.com,motpaks.com,websites-reference,unverified,root
+motpaks.com,motpaks.com,news-reference,unverified,new category
 treestatus.prod.lando.prod.cloudops.mozgcp.net,mozgcp.net,developer,,checked by hand
 merino.services.mozilla.com,mozilla.com,app-web-services,,checked by hand
 shavar.services.mozilla.com,mozilla.com,security-privacy,,checked by hand
@@ -885,7 +885,7 @@ hg-edge.mozilla.org,mozilla.org,developer,,checked by hand
 treeherder.mozilla.org,mozilla.org,developer,,checked by hand
 mrcoles.com,mrcoles.com,developer,,checked by hand
 az416426.vo.msecnd.net,msecnd.net,cloud-hosting,,root
-www.msn.com,msn.com,websites-reference,,root
+www.msn.com,msn.com,news-reference,,new category
 api.mxtoolbox.com,mxtoolbox.com,developer,,network and privacy test tool
 auth.mxtoolbox.com,mxtoolbox.com,developer,,network and privacy test tool
 images.mxtoolbox.com,mxtoolbox.com,developer,,network and privacy test tool
@@ -901,8 +901,8 @@ mynoise.world,mynoise.world,streaming,,root
 raycon.myshopify.com,myshopify.com,payments-commerce,,root
 support.mysudo.com,mysudo.com,messaging,,root
 apps.mzstatic.com,mzstatic.com,device-browser-app-store,,same as existing mzstatic.com
-nastykinkpigs.com,nastykinkpigs.com,streaming,adult,root
-www.secnav.navy.mil,navy.mil,websites-reference,,root
+nastykinkpigs.com,nastykinkpigs.com,adult,adult,new category
+www.secnav.navy.mil,navy.mil,government-nonprofit,,new category
 nearby.pw,nearby.pw,dns-network,dead,no longer resolves
 aefd.nelreports.net,nelreports.net,analytics,,root
 searx.neocities.org,neocities.org,app-web-services,,checked by hand
@@ -932,14 +932,14 @@ test-ipv6.nextdns.io,nextdns.io,dns-network,,root
 test.nextdns.io,nextdns.io,dns-network,,root
 dns.nextdns.org,nextdns.org,dns-network,,root
 help.nic.sa,nic.sa,dns-network,,root
-cdn.ncbi.nlm.nih.gov,nih.gov,websites-reference,,root
-pmc.ncbi.nlm.nih.gov,nih.gov,websites-reference,,root
-www.nist.gov,nist.gov,websites-reference,,root
+cdn.ncbi.nlm.nih.gov,nih.gov,government-nonprofit,,new category
+pmc.ncbi.nlm.nih.gov,nih.gov,government-nonprofit,,new category
+www.nist.gov,nist.gov,government-nonprofit,,new category
 nitter.net,nitter.net,social,,root
 nmap.online,nmap.online,developer,,network and privacy test tool
 nmap.org,nmap.org,developer,,network and privacy test tool
 www.nmi.com,nmi.com,payments-commerce,,root
-www.nocompromisegaming.com,nocompromisegaming.com,websites-reference,,root
+www.nocompromisegaming.com,nocompromisegaming.com,news-reference,,new category
 services.nofraud.com,nofraud.com,security-privacy,,root
 atlas.nomic.ai,nomic.ai,ai,,root
 ic.nordcdn.com,nordcdn.com,security-privacy,,root
@@ -952,7 +952,7 @@ dnsleak-api.nordvpn.com,nordvpn.com,security-privacy,,root
 nordvpn.com,nordvpn.com,security-privacy,,root
 web-api.nordvpn.com,nordvpn.com,security-privacy,,root
 j.northbeam.io,northbeam.io,analytics,,root
-pym.nprapps.org,nprapps.org,websites-reference,,root
+pym.nprapps.org,nprapps.org,news-reference,,new category
 www.nslookup.io,nslookup.io,developer,,network and privacy test tool
 2.android.pool.ntp.org,ntp.org,dns-network,,same as existing ntp.org
 3.pool.ntp.org,ntp.org,dns-network,,same as existing ntp.org
@@ -976,8 +976,8 @@ s.opoxv.com,opoxv.com,ads,,ad script on gambling sites (urlscan)
 na.edge.optable.co,optable.co,ads,,root
 optimise.net,optimise.net,ads,,root
 docs.oracle.com,oracle.com,help-support,,checked by hand
-a.orbsrv.com,orbsrv.com,ads,adult,root
-s.orbsrv.com,orbsrv.com,ads,adult,root
+a.orbsrv.com,orbsrv.com,adult,adult,new category
+s.orbsrv.com,orbsrv.com,adult,adult,new category
 cmp.osano.com,osano.com,security-privacy,,root
 blog.ostorlab.co,ostorlab.co,security-privacy,,root
 live.outlook.com,outlook.com,messaging,,root
@@ -994,7 +994,7 @@ c.paypal.com,paypal.com,payments-commerce,,root
 t.paypal.com,paypal.com,payments-commerce,,root
 www.paypal.com,paypal.com,payments-commerce,,root
 www.paypalobjects.com,paypalobjects.com,payments-commerce,,root
-a.pemsrv.com,pemsrv.com,ads,adult,root
+a.pemsrv.com,pemsrv.com,adult,adult,new category
 pentest-tools.com,pentest-tools.com,developer,,network and privacy test tool
 www.pentestpad.com,pentestpad.com,developer,,network and privacy test tool
 perchance.org,perchance.org,ai,,root
@@ -1012,12 +1012,12 @@ cdn.was-1.pipedriveassets.com,pipedriveassets.com,productivity,,root
 www-cms.pipedriveassets.com,pipedriveassets.com,productivity,,root
 plausible.io,plausible.io,analytics,,root
 config.playwire.com,playwire.com,ads,,root
-pnp.directory,pnp.directory,websites-reference,,print-and-play board game guides (urlscan)
-kik.pocketarena.com,pocketarena.com,websites-reference,,root
-cdn.porn.biz,porn.biz,streaming,adult,root
-p3.porn.biz,porn.biz,streaming,adult,root
-p7.porn.biz,porn.biz,streaming,adult,root
-www.porn.biz,porn.biz,streaming,adult,root
+pnp.directory,pnp.directory,news-reference,,new category
+kik.pocketarena.com,pocketarena.com,news-reference,,new category
+cdn.porn.biz,porn.biz,adult,adult,new category
+p3.porn.biz,porn.biz,adult,adult,new category
+p7.porn.biz,porn.biz,adult,adult,new category
+www.porn.biz,porn.biz,adult,adult,new category
 port.tools,port.tools,developer,,network and privacy test tool
 postegroapp.com,postegroapp.com,payments-commerce,,root
 eu.posthog.com,posthog.com,analytics,,root
@@ -1063,7 +1063,7 @@ analytics.regex101.com,regex101.com,analytics,,checked by hand
 regex101.com,regex101.com,developer,,checked by hand
 data.replo.app,replo.app,app-web-services,,root
 repology.org,repology.org,developer,,checked by hand
-www.researchgate.net,researchgate.net,websites-reference,,root
+www.researchgate.net,researchgate.net,news-reference,,new category
 www.reversely.ai,reversely.ai,security-privacy,,root
 cdn.richpanel.com,richpanel.com,help-support,,root
 api.riffsy.com,riffsy.com,streaming,,root
@@ -1075,13 +1075,13 @@ router-network.com,router-network.com,dns-network,,root
 contents.prod.rylkngdm.com,rylkngdm.com,app-web-services,,root
 game-service.prod.rylkngdm.com,rylkngdm.com,app-web-services,,root
 remote-levels.prod.rylkngdm.com,rylkngdm.com,app-web-services,,root
-edge-hls.saawsedge.com,saawsedge.com,streaming,adult,root
-xhvideo.sacdnssedge.com,sacdnssedge.com,streaming,adult,root
+edge-hls.saawsedge.com,saawsedge.com,adult,adult,new category
+xhvideo.sacdnssedge.com,sacdnssedge.com,adult,adult,new category
 studiolab.sagemaker.aws,sagemaker.aws,ai,,root
 notification.sandclowd.com,sandclowd.com,app-web-services,unverified,root
 isc.sans.edu,sans.edu,security-privacy,,root
 ced.sascdn.com,sascdn.com,ads,,root
-scm.sc-jpl.com,sc-jpl.com,websites-reference,unverified,root
+scm.sc-jpl.com,sc-jpl.com,news-reference,unverified,new category
 s7d1.scene7.com,scene7.com,cloud-hosting,,root
 cdn-api.scruffapp.com,scruffapp.com,social,,root
 cdn-profilemedia.scruffapp.com,scruffapp.com,social,,root
@@ -1119,7 +1119,7 @@ assets.sitescdn.net,sitescdn.net,cloud-hosting,,root
 processed-images.sliide.cloud,sliide.cloud,ads,,root
 assets.sliide.com,sliide.com,ads,,root
 payment.smart-glocal.com,smart-glocal.com,payments-commerce,,root
-www.snagajob.com,snagajob.com,websites-reference,,root
+www.snagajob.com,snagajob.com,news-reference,,new category
 developers.snap.com,snap.com,developer,,checked by hand
 snap.com,snap.com,social,,checked by hand
 values.snap.com,snap.com,social,,checked by hand
@@ -1133,7 +1133,7 @@ www.snapchat.com,snapchat.com,social,,most common for snapchat.com
 cdn.snigelweb.com,snigelweb.com,ads,,root
 socialtrafficnow.com,socialtrafficnow.com,ads,,root
 someonewhocares.org,someonewhocares.org,security-privacy,,root
-www.soscisurvey.de,soscisurvey.de,websites-reference,,root
+www.soscisurvey.de,soscisurvey.de,news-reference,,new category
 www.sotwe.com,sotwe.com,social,,root
 kik.soundcloud.com,soundcloud.com,streaming,,root
 www.speedguide.net,speedguide.net,developer,,network and privacy test tool
@@ -1155,8 +1155,8 @@ manage.statuspage.io,statuspage.io,help-support,,root
 q7qtb4pt5dq3.statuspage.io,statuspage.io,help-support,,root
 test.statuspage.io,statuspage.io,help-support,,root
 test1282.statuspage.io,statuspage.io,help-support,,root
-m.str8ongay.com,str8ongay.com,streaming,adult,root
-static-proxy.strpst.com,strpst.com,streaming,adult,root
+m.str8ongay.com,str8ongay.com,adult,adult,new category
+static-proxy.strpst.com,strpst.com,adult,adult,new category
 surfshark.com,surfshark.com,security-privacy,,root
 dlmgr.gtm.svcmot.com,svcmot.com,device-browser-app-store,,same as existing svcmot.com
 api.swishapps.ai,swishapps.ai,app-web-services,,root
@@ -1175,12 +1175,12 @@ talky.pw,talky.pw,messaging,,root
 g2master-us-east.tclclouds.com,tclclouds.com,device-browser-app-store,,root
 g2master-us-west.tclclouds.com,tclclouds.com,device-browser-app-store,,root
 i.tct-rom.com,tct-rom.com,device-browser-app-store,,root
-techcrunch.com,techcrunch.com,websites-reference,,root
-www.techfry.com,techfry.com,websites-reference,,root
+techcrunch.com,techcrunch.com,news-reference,,new category
+www.techfry.com,techfry.com,news-reference,,new category
 cdn.techlockdown.com,techlockdown.com,developer,,network and privacy test tool
 www.techlockdown.com,techlockdown.com,developer,,network and privacy test tool
 plexus.techlore.tech,techlore.tech,security-privacy,,root
-www.techtarget.com,techtarget.com,websites-reference,,root
+www.techtarget.com,techtarget.com,news-reference,,new category
 web.telegra.org,telegra.org,,invalid,likely typo of telegra.ph / telegram.org
 telegra.ph,telegra.ph,messaging,,root
 bugs.telegram.org,telegram.org,messaging,,same as existing telegram.org
@@ -1214,10 +1214,10 @@ www.textnow.com,textnow.com,messaging,,most common for textnow.com
 assets.thdstatic.com,thdstatic.com,payments-commerce,,root
 dam.thdstatic.com,thdstatic.com,payments-commerce,,root
 theorem.ca,theorem.ca,developer,,checked by hand
-jupiter3.thisvid.com,thisvid.com,streaming,adult,root
-jupiter4.thisvid.com,thisvid.com,streaming,adult,root
-media.thisvid.com,thisvid.com,streaming,adult,root
-thisvid.com,thisvid.com,streaming,adult,root
+jupiter3.thisvid.com,thisvid.com,adult,adult,new category
+jupiter4.thisvid.com,thisvid.com,adult,adult,new category
+media.thisvid.com,thisvid.com,adult,adult,new category
+thisvid.com,thisvid.com,adult,adult,new category
 sf16-sg.tiktokcdn.com,tiktokcdn.com,streaming,,checked by hand
 www.time.gov,time.gov,dns-network,,root
 time.is,time.is,developer,,network and privacy test tool
@@ -1237,11 +1237,11 @@ liveops.tripledotapi.com,tripledotapi.com,app-web-services,,root
 notifire.tripledotapi.com,tripledotapi.com,app-web-services,,root
 solitaire-production.tripledotapi.com,tripledotapi.com,app-web-services,,root
 images.trvl-media.com,trvl-media.com,payments-commerce,,root
-cdn.tsyndicate.com,tsyndicate.com,ads,adult,root
-lcdn.tsyndicate.com,tsyndicate.com,ads,adult,root
-tsyndicate.com,tsyndicate.com,ads,adult,root
+cdn.tsyndicate.com,tsyndicate.com,adult,adult,new category
+lcdn.tsyndicate.com,tsyndicate.com,adult,adult,new category
+tsyndicate.com,tsyndicate.com,adult,adult,new category
 www.twaino.com,twaino.com,social,,root
-ad.twinrdengine.com,twinrdengine.com,ads,adult,ad script on adult sites (urlscan)
+ad.twinrdengine.com,twinrdengine.com,adult,adult,new category
 blog.twitter.com,twitter.com,social,,most common for twitter.com
 help.twitter.com,twitter.com,help-support,,keyword
 mobile.twitter.com,twitter.com,social,,most common for twitter.com
@@ -1256,7 +1256,7 @@ m.uber.com,uber.com,app-web-services,,most common for uber.com
 trip.uber.com,uber.com,app-web-services,,most common for uber.com
 uber.com,uber.com,app-web-services,,most common for uber.com
 www.uber.com,uber.com,app-web-services,,most common for uber.com
-ucirvinesports.com,ucirvinesports.com,websites-reference,,root
+ucirvinesports.com,ucirvinesports.com,news-reference,,new category
 prod.uidapi.com,uidapi.com,ads,,root
 support.umbrella.com,umbrella.com,security-privacy,,root
 cdp.cloud.unity3d.com,unity3d.com,ads,,same as existing unity3d.com
@@ -1285,11 +1285,11 @@ stc.utdstc.com,utdstc.com,cloud-hosting,,root
 utf8-chartable.de,utf8-chartable.de,developer,,checked by hand
 www.utf8-zeichentabelle.de,utf8-zeichentabelle.de,developer,,checked by hand
 verifalia.com,verifalia.com,developer,,network and privacy test tool
-www.videoxx.com,videoxx.com,streaming,adult,root
+www.videoxx.com,videoxx.com,adult,adult,new category
 play.vidyard.com,vidyard.com,streaming,,root
 dev.visualwebsiteoptimizer.com,visualwebsiteoptimizer.com,analytics,,root
-cdn.vocabulary.com,vocabulary.com,websites-reference,,root
-www.vocabulary.com,vocabulary.com,websites-reference,,root
+cdn.vocabulary.com,vocabulary.com,news-reference,,new category
+www.vocabulary.com,vocabulary.com,news-reference,,new category
 config.ads.vungle.com,vungle.com,ads,,root
 logs.ads.vungle.com,vungle.com,ads,,root
 4g2.vzwdm.com,vzwdm.com,dns-network,,root
@@ -1322,14 +1322,14 @@ shop.whois.com,whois.com,developer,,network and privacy test tool
 www.whois.com,whois.com,developer,,network and privacy test tool
 whoisfreaks.com,whoisfreaks.com,developer,,network and privacy test tool
 whotracks.me,whotracks.me,security-privacy,,root
-www.wikidata.org,wikidata.org,websites-reference,,root
+www.wikidata.org,wikidata.org,news-reference,,new category
 upload.wikimedia.org,wikimedia.org,streaming,,checked by hand
-en.wikipedia.org,wikipedia.org,websites-reference,,root
-www.wikipedia.org,wikipedia.org,websites-reference,,root
-www.wikiversity.org,wikiversity.org,websites-reference,,root
+en.wikipedia.org,wikipedia.org,news-reference,,new category
+www.wikipedia.org,wikipedia.org,news-reference,,new category
+www.wikiversity.org,wikiversity.org,news-reference,,new category
 abalegalanswersdata.blob.core.windows.net,windows.net,cloud-hosting,,checked by hand
 nvlupin.blob.core.windows.net,windows.net,cloud-hosting,,checked by hand
-tg-game.wizzwoods.com,wizzwoods.com,websites-reference,,root
+tg-game.wizzwoods.com,wizzwoods.com,news-reference,,new category
 wnouedleuwvj.com,wnouedleuwvj.com,ads,dead,no longer resolves; random name registered Feb 2026
 i0.wp.com,wp.com,cloud-hosting,,root
 i1.wp.com,wp.com,cloud-hosting,,root
@@ -1353,43 +1353,43 @@ xenforo.com,xenforo.com,social,,root
 assets.xfinity.com,xfinity.com,dns-network,,root
 www.xfinity.com,xfinity.com,dns-network,,root
 xfinity.com,xfinity.com,dns-network,,root
-blackbox.xhamster.com,xhamster.com,streaming,adult,root
-cnt.xhamster.com,xhamster.com,streaming,adult,root
-collector.xhamster.com,xhamster.com,streaming,adult,root
-fido.xhamster.com,xhamster.com,streaming,adult,root
-us-west-1.xhamster.com,xhamster.com,streaming,adult,root
-us-west-2.xhamster.com,xhamster.com,streaming,adult,root
-xhamster.com,xhamster.com,streaming,adult,root
-xhamsterlive.com,xhamsterlive.com,streaming,adult,root
-ic-st-nss.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
-ic-tt-nss.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
-ic-ut-nss.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
-ic-vrm-nss.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
-ic-vt-nss.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
-static-ah.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
-static-nss.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
-thumb-v1.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
-thumb-v2.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
-thumb-v5.xhcdn.com,xhcdn.com,streaming,adult,same as existing xhcdn.com
+blackbox.xhamster.com,xhamster.com,adult,adult,new category
+cnt.xhamster.com,xhamster.com,adult,adult,new category
+collector.xhamster.com,xhamster.com,adult,adult,new category
+fido.xhamster.com,xhamster.com,adult,adult,new category
+us-west-1.xhamster.com,xhamster.com,adult,adult,new category
+us-west-2.xhamster.com,xhamster.com,adult,adult,new category
+xhamster.com,xhamster.com,adult,adult,new category
+xhamsterlive.com,xhamsterlive.com,adult,adult,new category
+ic-st-nss.xhcdn.com,xhcdn.com,adult,adult,new category
+ic-tt-nss.xhcdn.com,xhcdn.com,adult,adult,new category
+ic-ut-nss.xhcdn.com,xhcdn.com,adult,adult,new category
+ic-vrm-nss.xhcdn.com,xhcdn.com,adult,adult,new category
+ic-vt-nss.xhcdn.com,xhcdn.com,adult,adult,new category
+static-ah.xhcdn.com,xhcdn.com,adult,adult,new category
+static-nss.xhcdn.com,xhcdn.com,adult,adult,new category
+thumb-v1.xhcdn.com,xhcdn.com,adult,adult,new category
+thumb-v2.xhcdn.com,xhcdn.com,adult,adult,new category
+thumb-v5.xhcdn.com,xhcdn.com,adult,adult,new category
 xnkqsedyn.com,xnkqsedyn.com,ads,dead,no longer resolves; random name registered Feb 2026
-hls-cdn77.xnxx-cdn.com,xnxx-cdn.com,streaming,adult,same as existing xnxx-cdn.com
-thumbs-gcore.xnxx-cdn.com,xnxx-cdn.com,streaming,adult,same as existing xnxx-cdn.com
-www.xnxx.com,xnxx.com,streaming,adult,root
+hls-cdn77.xnxx-cdn.com,xnxx-cdn.com,adult,adult,new category
+thumbs-gcore.xnxx-cdn.com,xnxx-cdn.com,adult,adult,new category
+www.xnxx.com,xnxx.com,adult,adult,new category
 www.xolphin.com,xolphin.com,security-privacy,,root
 path1.xtracloud.net,xtracloud.net,cloud-hosting,,root
 path2.xtracloud.net,xtracloud.net,cloud-hosting,,root
 path3.xtracloud.net,xtracloud.net,cloud-hosting,,root
 time.xtracloud.net,xtracloud.net,cloud-hosting,,root
-cdn77-pic.xvideos-cdn.com,xvideos-cdn.com,streaming,adult,same as existing xvideos-cdn.com
-gallery-cdn77.xvideos-cdn.com,xvideos-cdn.com,streaming,adult,same as existing xvideos-cdn.com
-gallery-gcore.xvideos-cdn.com,xvideos-cdn.com,streaming,adult,same as existing xvideos-cdn.com
-hls-gcore.xvideos-cdn.com,xvideos-cdn.com,streaming,adult,same as existing xvideos-cdn.com
-profile-cdn77.xvideos-cdn.com,xvideos-cdn.com,streaming,adult,same as existing xvideos-cdn.com
-profile-gcore.xvideos-cdn.com,xvideos-cdn.com,streaming,adult,same as existing xvideos-cdn.com
-static-cdn77.xvideos-cdn.com,xvideos-cdn.com,streaming,adult,same as existing xvideos-cdn.com
-www.xvideos.com,xvideos.com,streaming,adult,root
-info.xvideos.net,xvideos.net,streaming,adult,root
-go.xxxviijmp.com,xxxviijmp.com,ads,adult,root
+cdn77-pic.xvideos-cdn.com,xvideos-cdn.com,adult,adult,new category
+gallery-cdn77.xvideos-cdn.com,xvideos-cdn.com,adult,adult,new category
+gallery-gcore.xvideos-cdn.com,xvideos-cdn.com,adult,adult,new category
+hls-gcore.xvideos-cdn.com,xvideos-cdn.com,adult,adult,new category
+profile-cdn77.xvideos-cdn.com,xvideos-cdn.com,adult,adult,new category
+profile-gcore.xvideos-cdn.com,xvideos-cdn.com,adult,adult,new category
+static-cdn77.xvideos-cdn.com,xvideos-cdn.com,adult,adult,new category
+www.xvideos.com,xvideos.com,adult,adult,new category
+info.xvideos.net,xvideos.net,adult,adult,new category
+go.xxxviijmp.com,xxxviijmp.com,adult,adult,new category
 m.yelp.com,yelp.com,social,,root
 www.yelp.com,yelp.com,social,,root
 s3-media0.fl.yelpcdn.com,yelpcdn.com,social,,root
@@ -1402,6 +1402,6 @@ zcancel.com,zcancel.com,,invalid,likely typo of xcancel.com
 www.zeitverschiebung.net,zeitverschiebung.net,dns-network,,root
 vjs.zencdn.net,zencdn.net,cloud-hosting,,root
 midjourney.zendesk.com,zendesk.com,help-support,,same as existing zendesk.com
-zipthelake.com,zipthelake.com,websites-reference,,root
+zipthelake.com,zipthelake.com,news-reference,,new category
 desk.zoho.in,zoho.in,productivity,,root
 zoom.us,zoom.us,messaging,,checked by hand

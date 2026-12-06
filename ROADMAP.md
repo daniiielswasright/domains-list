@@ -63,7 +63,8 @@ Threads, WhatsApp), Microsoft, Reddit, Snap, X Corp.
 - [x] Put network and privacy test tools (leak tests, IP lookups, WHOIS, DNS checkers, URL scanners) in Developer Tools & Docs
 - [ ] Review the proposed categories, then move the domains onto the A–Z and category pages (and into `_data/domains.csv` with an owner)
 - [x] Add a "Developer Tools & Docs" category (`type/developer/`): 17 domains moved in from Help, Docs & Support and Application & Web Services; 124 new domains proposed for it
-- [ ] Decide what to do with the 68 domains that still have no category (`websites-reference` in the CSV, listed in `scripts/new-categories.md`)
+- [x] Add an "Adult Content" category (`type/adult/`): 154 domains moved in from Audio, Video & Media, Cloud Hosting and Social; 94 new domains proposed for it
+- [x] Add "News & Reference" (44 new domains) and "Government & Nonprofit" (29 new domains) to the proposals; their pages get created when the new domains go on the site
 - [x] Fix the proposed categories that were copied from the wrong part of a root domain (121 changed)
 - [x] Check the 24 `unverified` hostnames, on 23 domains (10 domains identified, 6 no longer exist, 7 still unknown)
 - [ ] Drop the `dead` domains and drop the 16 `invalid` ones (typos, not real hostnames)

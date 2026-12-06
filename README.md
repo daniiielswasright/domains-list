@@ -38,6 +38,7 @@ domains-list/
 │
 └── type/                      ← browse by category
     ├── ads/
+    ├── adult/
     ├── ai/
     ├── analytics/
     ├── app-web-services/
