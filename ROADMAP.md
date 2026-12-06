@@ -53,18 +53,17 @@ Threads, WhatsApp), Microsoft, Reddit, Snap, X Corp.
 - [x] Update the counts, the All page and the totals on the Domains Index and Search page
 - [x] Re-check that every count matches
 
-## 7. Uncategorized hostnames
+## 7. Uncategorized hostnames ✅
 
-- [ ] Work through the ~530 left over from the working list and give each a category (file not uploaded yet)
-- [x] `Remaining_Domains.txt` (2,788 domains): 767 were already listed; 615 throwaway test hostnames removed; 22 typos and dead domains dropped (kept in `scripts/dropped-domains.csv`); **1,384 added** to the site with an owner and a category
+- [x] `Remaining_Domains.txt` (2,788 domains), most likely the leftover list this item was for: 767 were already listed; 615 throwaway test hostnames removed; 22 typos and dead domains dropped (kept in `scripts/dropped-domains.csv`); **1,384 added** to the site with an owner and a category
 - [x] New categories: Adult Content, Developer Tools & Docs, Government & Nonprofit, News & Reference
-- [ ] Check the 7 domains whose purpose is still unclear (cdn.wtf, hrpworld.com, motpaks.com, oojoovae.org, quibey.com, sandclowd.com, sc-jpl.com)
 
 ## 8. "What it does" notes and owner
 
 - [x] Create `_data/domains.csv` with the columns `domain, root, owner, note, block`
 - [x] Fill in `owner` for every domain (quick, and it unlocks provider pages and owner search)
-- [ ] Review the domains whose owner is `Unknown` (26 root domains, mostly ad and adult networks)
+- [ ] Check the 7 domains whose purpose is still unclear (cdn.wtf, hrpworld.com, motpaks.com, oojoovae.org, quibey.com, sandclowd.com, sc-jpl.com)
+- [ ] Review the domains whose owner is `Unknown` (86 root domains, mostly ad networks, adult networks and unidentified servers)
 - [ ] Fill in `note`, starting with the largest categories
 - [ ] Show the note as a small grey line under each domain on the A–Z pages (owner is **not** shown there; it lives on the provider pages)
 - [ ] Domains without a note just show the domain
